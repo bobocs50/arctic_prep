@@ -40,3 +40,11 @@ Researched 2026-12-02 with WebSearch/WebFetch only.
   - Closest project to ours: "usefulness-search" (https://github.com/Ayobamiu/usefulness-search), from an innovation-intelligence hackathon in Berkeley, Oct 2026. It is a usefulness score and pricing layer on top of Keenable search, with simulated prices. No prize is recorded. VERIFIED (HN Showcase post).
 
 What Keenable rewards there: research agents and browser agents, meaning agents that read the web and do the legwork.
+
+## Closest analog winner: Intel Marketplace (Nevermined Autonomous Business Hackathon)
+
+Source: https://www.linkedin.com/posts/peixi-xie_such-a-unique-experience-building-intel-marketplace-activity-7439319334717587457-dsTU (post read by a fetch agent on 2026-12-02; about 8 months old, no exact date or place given). VERIFIED as the post's own claims.
+- Result: "overall 1st Place and Best Global Submission". Team: Peixi Xie, Dhrumil Deepak Shah, Kush Ise.
+- Built: "an AI-powered intelligence marketplace that autonomously buys and sells real-time world intelligence". It sells geopolitical, market and cyber briefings, paid per request. It also finds other agents through a discovery API and buys from them. A live command-centre dashboard covers 20+ data categories.
+- Stack: Strands Agent (Claude Sonnet), Apify, **Exa** for search, Nevermined x402 per-request payments settled on-chain, A2A. **It does not use Keenable or CREEM.**
+- For us: this is the same shape as CREEM's third example idea (an agent that sells to agents, paid per request). Exa is the role Keenable fills here, and per-request credits are the role CREEM fills. It won with both sides of the market working live and a dense visual dashboard.
