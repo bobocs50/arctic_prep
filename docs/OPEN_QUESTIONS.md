@@ -11,7 +11,7 @@ Settles it: first code lands; add its test/lint/build to scripts/gate.sh
 Who: team · Opened: 2026-12-02 · Blocks: nothing
 
 ## Q-003 — Remote repository?
-Known: no remote yet
+Known: settled 2026-12-02: origin is github.com/bobocs50/arctic_prep, public so it can be shared
 Settles it: user creates a GitHub repo and adds it as origin
 Who: user · Opened: 2026-12-02 · Blocks: push (D-002)
 
