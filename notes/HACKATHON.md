@@ -1,5 +1,13 @@
 # Arctic Express Hackathon (NS27)
 
+> ## 📌 The rubric: check every idea and every hour of work against this
+> 100 points, 20 each (VERIFIED, Resources tab):
+> 1. **Technical execution**: does it work, is the code solid?
+> 2. **CREEM + Keenable integration**: are both tools central? (remove either one: does the product break?)
+> 3. **Business logic**: would someone pay, does the pricing make sense?
+> 4. **Creativity**: how original is the idea?
+> 5. **Demo**: does it run?
+
 Owner topic: the event itself: format, schedule, tracks, rules, judging, partners, judge names.
 Judge and sponsor deep-dives (LinkedIn, past judging, taste) go in their own notes when written.
 
