@@ -21,6 +21,30 @@ Organised by NS27 x Iterate x Aaltoes. Discord: https://discord.com/invite/t96yN
 stage finalists at 20:00 → top 40 announced 21:00. Only the main track (CREEM + Keenable, 5×20 points) counts.
 Side challenges (Boat, Verda) do not help qualification.
 
+### Minimum to make the top 40 (written 2026-12-02; the rules above are VERIFIED, the bar is inferred)
+
+The 40 places are people, not teams: about 10–13 teams. In practice we need to finish **top 2 of the ~8 teams
+in our room**, which puts us roughly in the top 20%. Rooms are 18:15. Half-working is not enough.
+
+**Pass/fail gates (miss one and we are out):**
+1. Submitted by **18:00**: a 2-minute demo video on YouTube, a short description and a public GitHub repo.
+2. The repo has **no commits before the event** (start a fresh repo on the day). Open-source libraries, APIs and models used are credited.
+3. **CREEM and Keenable are both used**, and each is central. Either one bolted on loses the integration 20 and probably the room.
+4. The 3-person team is present for the whole event.
+
+**Minimum to finish top 2 of 8:**
+- **One loop that works live, end to end, every time** (demo and technical execution are 40 of 100 points). Use one path, not many features:
+  a Keenable query whose result is visible → a decision → a CREEM test-mode checkout → a signed webhook → something unlocks on screen.
+- **A one-sentence pitch with a buyer and a price** ("X for Y, €Z per unit via CREEM"). Business logic is 20 points and the cheapest to earn.
+- **A rehearsed 1:30 pitch**: about 20 s problem and buyer, 60 s live demo, 10 s price and ask. Have answers ready for "why not Stripe", "what does Keenable add", "what is stubbed".
+- **Honesty**: say what is mocked, and use no invented numbers.
+
+**What we can skip for the top 40:** traction (scores 0), side challenges, polish beyond the demo path,
+more than one niche, scale claims. Creativity is 20 points, but a clean working loop beats a clever broken one.
+
+**Time plan (dev 09:30–18:00):** the CREEM checkout and webhook plus a Keenable call working by about 12:00. The full loop by about 15:00.
+Freeze at 16:30. Record the video by 17:15, then submit, with a buffer before 18:00.
+
 ## Shape
 
 - 200 hackers, teams of 3–4 (minimum 3), 18+, in person for the whole event.
