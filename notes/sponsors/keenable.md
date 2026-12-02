@@ -97,3 +97,15 @@ Python: `client.search(...)`, then `client.fetch(urls, prompt=...)` on the top U
    `subscription.canceled` webhook deletes the monitor. Lifecycle is visibly coupled.
 
 Open: which idea the team picks is a team decision, not settled here.
+
+## Round 4: recent writing (2026-12-02)
+
+VERIFIED (https://docs.keenable.ai/changelog.md). Newest first:
+- 2026-12-01: SDK 0.5.0 for Python, TypeScript, Go and Rust. Adds `identity()`, `billing()`, search `moderation`, session IDs, and USD cost and balance in fetch results. Also per-kind rate limits.
+- 2026-11-30: Agent skills: five CLI skills, installed with `npx skills add` or `keenable setup skills`. CLI 0.12.0 adds a `configure-mcp` preview.
+- 2026-11-25: Time Machine versions. Lists capture times for a URL (`acquired_at`), and fetch reads a past version. Early Access, free for now.
+- 2026-11-24: keyless fetch of up to 10 URLs. Cost and balance on every billed call.
+- 2026-11-22: `objective` ranking param.
+- 2026-11-17/18: Monitors. Watch the web for new pages on a topic, or watch one page. Signed webhooks, 10-minute schedules, `output_schema`. MCP tools `create_monitor`, `list_monitors`, `get_monitor_results` and `delete_monitor`. Free for now, up to 100 monitors.
+- Sep 2026: SELECT listed as a Claude connector and an OpenAI plugin. Search and fetch available on Baseten.
+- Freshest features to use: Monitors with webhooks, Time Machine, agent skills, `objective` ranking.

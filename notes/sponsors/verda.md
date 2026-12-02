@@ -65,3 +65,18 @@ print(r.choices[0].message.content or r.choices[0].message.reasoning_content)
 - Use Verda Inference (open models, EU-hosted) as the LLM backend of whatever we build. This is cheap and shows sovereignty.
 - Serverless container running a custom or fine-tuned open model with scale-to-zero, showing the cost curve.
 - If eligible for both challenges: Boat CPU VMs as the agent swarm, Verda GPUs or inference as the brain.
+
+## Round 4: recent writing (2026-12-02)
+
+VERIFIED (https://verda.com/blog), Sep to Dec 2026:
+- 2026-12-02: GLM-5.4 on Verda Inference. Multimodal input for design- or screenshot-to-app agents.
+- 2026-11-26: Slush recap, "Europe's AI needs European compute": sovereignty and physical AI.
+- 2026-11-24: kernelbench.com GPU profiling with Nsight on Verda.
+- 2026-11-13: DeepSeek V4.1 Flash on Verda Inference. 1M context, OpenAI-compatible, from $0.15 per million input tokens.
+- 2026-11-09: Junction 2026 presence, with GPU credits.
+- 2026-11-04: Verda Inference preview with Kimi K3.1 Pro, aimed at long-context agentic workloads.
+- 2026-10-28: Object Storage beta. S3-compatible, all-NVMe, free egress.
+- 2026-10-14: Confidential Computing on HGX B300/B200.
+- 2026-09-22: raised $189M.
+- Earlier posts: Instant clusters (Slurm on Kubernetes), ClusterMAX Bronze, and customer stories (Aleph Alpha, Epsilon Health, ExpressAI).
+- Freshest features to use: Verda Inference (Kimi K3.1 Pro, DeepSeek V4.1 Flash, GLM-5.4), Object Storage, Confidential Computing. EU sovereignty is the narrative.

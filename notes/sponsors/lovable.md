@@ -30,3 +30,12 @@ Owner topic: Lovable as credits sponsor at Arctic Express. Researched 2026-12-02
 - Stockholm 24h hackathon at EQT Ventures, hosted by Talisha White (Community Lead, Lovable), with an "Emil (Lovable)"
   as preliminary judge (ASSERTED, search summary of
   https://lovable.dev/en/video/live-hackathon-showdown-440k-in-prizes-startup-dreams-built-in-24-hours). Criteria not found.
+
+## Round 4
+Source: https://community-hackathon-playbook.lovable.app/participant-resources (VERIFIED, fetched 2026-12-02).
+- Credit amount and expiry are per event; they come in the event email or host portal. Amount for Arctic Express: UNKNOWN.
+- Codes: one shared event code or single-use individual codes.
+- Claim: lovable.dev -> sign up or Settings -> Plans & Credits -> Pro Plan 1 -> check checkout currency (USD/EUR/GBP/BRL must match code) -> enter code. Mismatch: email community@lovable.dev before paying.
+- Already on paid plan: create a new workspace to redeem.
+- Tips: never post codes (leaked codes get disabled); do not test single-use codes; teams of 2-4, one owner invites others by email, prompts queue in order; publishing is free and the live link is the submission; republish after changes (preview differs from published).
+- Sibling pages: /advanced-building, /#resources, /#share (who to tag), academy.lovable.app/academy/prompting.

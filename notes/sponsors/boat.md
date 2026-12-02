@@ -90,3 +90,12 @@ None found for Boat as a sponsor. It is a 2026 company, and this may be its firs
 3. **CPU inference on xlarge**: a hand-tuned kernel or quantisation that beats llama.cpp tokens/s on the same 16 vCPU VM, with a rerunnable bench.
 4. **Swarm sync primitive**: a CRDT or git-like layer that merges disk diffs from forked agents. Measure merge time and conflict rate.
 Decision needed (team): which idea, and whether we enter Challenge 1 at all (Q-001).
+
+## Round 4: recent writing (2026-12-02)
+
+VERIFIED blog index (https://boat.dev/blog); newest post is Aug 2026:
+- 2026-08-11 "Build an Issue-to-PR Software Factory on boat": OpenFactory turns GitHub, Linear and Sentry issues into planned, tested, independently reviewed PRs.
+- 2026-08-08 "Containers vs VMs": argues agent sandboxes should be real machines (microVMs). Claims "boat gives every agent a full VM".
+- 2026-06-30 benchmark of five sandbox providers (boat, E2B, Daytona, exe, Islo) on a Devin-clone build. boat funded the study.
+- boat.dev/changelog returns 404. x.com/boatdotdev was not fetchable (402).
+- What they brag about: full VMs per agent, long-lived state, Docker inside, and autonomous issue-to-PR pipelines.

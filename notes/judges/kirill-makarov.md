@@ -79,3 +79,8 @@ LinkedIn: linkedin.com/in/luaroncrew
 - Co-founder @ Boat since Jul 2025 (Paris/remote), YC F26.
 - Before: software engineer Volvo Group (Lyon, 2023–25); full-stack at Ubikap (Angular/Node, API performance work); co-founder farswap (crypto trading optimisation, wrote a white paper, NEAR accelerator, pitched VCs); Yandex contract assessor rating CS search relevance.
 - **Taste:** quantitative, crypto/trading background plus search relevance. Rewards measured performance gains and honest numbers (fits the Boat rubric: 50% depth, 50% explanation/demo).
+
+## Round 4: recent writing (2026-12-02)
+
+- GitHub luaroncrew: VERIFIED (https://github.com/luaroncrew). Pinned repos are vibetrader (Python, 53 stars) and 0xCollateral-protocol (TypeScript). Neither has a description, and there is no recent agent work in public.
+- No personal posts found. For his company's messaging, see notes/sponsors/boat.md Round 4.

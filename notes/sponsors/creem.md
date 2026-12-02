@@ -80,3 +80,10 @@ switch (event.eventType) { case "checkout.completed": /* grant access */ }
 - Product/price objects created programmatically by the agent (via API or MCP), not by hand.
 - Webhook-driven state: `checkout.completed` unlocks the agent run, live in the demo.
 See keenable.md for joint ideas.
+
+## Round 4: recent writing (2026-12-02)
+
+- No changelog found: creem.io/changelog and docs.creem.io/changelog both return 404. X was not fetched.
+- ASSERTED (https://digg.com/tech/p4j84ljk): a user reported "a ton of updates" around 2026-09-17. Unverified.
+- Docs list payment methods (https://docs.creem.io/merchant-of-record/finance/payment-methods), but no dated new features were found. Revenue splits are an older feature.
+- Gap: no evidence on the fresh features Creem would want to see used. To settle it, ask the Creem team or check their X feed by hand.

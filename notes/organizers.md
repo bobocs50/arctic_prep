@@ -66,3 +66,16 @@ Researched 2026-12-02, WebSearch/WebFetch only.
 - Mistral Worldwide Hackathon was run by the Iterate team with W&B, NVIDIA and AWS. Local winners
   plus Mistral staff picks went on to a global final on 9 Mar (ASSERTED, search summary of
   https://luma.com/mistralhack-paris). See notes/past-winners.md.
+
+## Round 4
+- Luma hosts: Gleb Ershov, Arturs Zustars, Louis Rosenthal, Yoan Di Cosmo, Elsa Ibos, Aaltoes, Henri Bonamy; presented by NS27 (VERIFIED, https://luma.com/ppxp9k0p).
+- Henri Bonamy: listed as Luma host only. Role at Iterate and any posts about this event not found by web search (UNKNOWN; settle by reading his LinkedIn or asking at check-in).
+- ns27hack.com pages: home, /mission, /backers. No people, rules, prizes, FAQ, train or Lapland pages exist; no FAQ page found (VERIFIED, https://ns27hack.com). Partner booking link: cal.com/artursz/ns27-partner.
+- Mission: NS27 is a recurring program "created with Aaltoes"; Edition I = 40 builders, Helsinki to Lapland, "8 hours to ship and pitch" after arrival; goal "Europe's permanent stage for its best technical builders" (VERIFIED, https://ns27hack.com/mission).
+- Full backer list (VERIFIED, https://ns27hack.com/backers):
+  - Special partners: Iterate, Aaltoes
+  - Arctic Express sponsors: CREEM, Keenable, Boat, Verda, AWS, Project A, Transition, Startup Foundation
+  - Technology sponsors: Anthropic, Lovable, Framer
+  - Ecosystem: UnternehmerTUM, Maria 01, Enfuce, Hanken Business Lab, AaltoAI, Rockit, START Munich, Hackathon Hub, Unicorn Mafia
+  - Vercel: not listed.
+- Rules/prizes from Luma: teams of 3-4; keep Dec 4-6 open; main challenge winner chosen by main sponsor; track prizes from challenge partners; top 40 spend weekend with investors and challenge companies (VERIFIED, https://luma.com/ppxp9k0p). Main sponsor not named.

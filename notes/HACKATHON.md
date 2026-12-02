@@ -7,6 +7,12 @@ Source: https://iterate.inc/arctic-express-hackathon (HOME, JUDGES & MENTORS, RE
 read in Chrome on 2026-12-02. Everything below is VERIFIED from that page unless marked.
 Organised by NS27 x Iterate x Aaltoes. Discord: https://discord.com/invite/t96yNjetu
 
+## Our goal: top 40 (team First Light)
+
+40 seats ≈ 10–13 teams of ~50, about the top 20%. Path: top 2 of our ~8-team room at 19:30 → one of 14
+stage finalists at 20:00 → top 40 announced 21:00. Only the main track (CREEM + Keenable, 5×20 points) counts.
+Side challenges (Boat, Verda) do not help qualification.
+
 ## Shape
 
 - 200 hackers, teams of 3–4 (minimum 3), 18+, in person for the whole event.

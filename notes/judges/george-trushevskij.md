@@ -49,3 +49,15 @@ LinkedIn: linkedin.com/in/georgy-trushevskiy (spelled Georgy Trushevskiy). Mutua
 - Before: Google Trust & Safety via Cognizant (Lisbon), ran a Paris creative/marketing studio (20+ clients, team of 6), market-entry consulting, founded a hydroponics brand at 17 in Prague, actor in Miracle Workers S2, clothing brand at 14.
 - About: says his project docs state architecture, dependencies and limitations clearly.
 - **Taste:** agent infrastructure builder with a marketing/storytelling past. Likely rewards persistent, reliable agents that do real work, with clear architecture and honest limits, and a strong pitch.
+
+## Round 4: recent writing (2026-12-02)
+
+- trusynth.com: VERIFIED (https://trusynth.com). TRU's SynthOS is a native macOS app for Apple silicon. Each asset gets a "Synth" with its own AI computer: email, website, memory, phone and voice. Agents use a browser, a terminal, scheduled loops and connected apps, and their output goes to a vault of plain files.
+  - Values: ownership ("Every update and every action lands in the Synth's own record"), approval gates on risky actions, paying model makers directly "with no markup", and memory that compounds.
+- github.com/gtrush03: VERIFIED (https://github.com/gtrush03). He has 211 repos. Pinned, mostly NYC hackathon builds:
+  - genie: a JellyJelly feed routed to autonomous Claude Code agents that deploy products
+  - ghost: a Monad trading agent
+  - greenroom: three agents in an encrypted group chat
+  - HACKERA: World Cup scouting multi-agent, claims 81% accuracy
+  - oracle-society and oracle-world-explorer: agents in Gaussian-splat 3D worlds with gesture control
+- Taste read: a serial hackathon builder who likes autonomous multi-agent systems with a vivid demo, 3D/visual flair, and agents that hold real identities and tools.

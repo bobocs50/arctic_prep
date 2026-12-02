@@ -41,3 +41,9 @@ LinkedIn: linkedin.com/in/klausjulin. Blog: https://kjulin.dev
 - Staff Software Engineer @ Verda since Aug 2026 ('building the full-stack AI cloud'). Still listed as co-founder & CTO of Introist (2022–). Wunderdog lead engineer (2016–21), tech lead Avarko, entrepreneur at QOCO Systems (2010–14).
 - About: 'Building software hasn't been this fun for a long time'; builds personal AI agents on the side and writes about it. Recent posts: at the Verda booth at Slush talking about agents.
 - **Taste:** senior engineer and repeat founder who builds agents himself. Read kjulin.dev before pitching; expect him to value a real agent architecture over a wrapper.
+
+## Round 4: recent writing (2026-12-02)
+
+- kjulin.dev: VERIFIED (https://kjulin.dev) it is an expired-domain parking page (Namecheap). It has no posts, so there was nothing to summarise.
+- LinkedIn posts, seen only as search snippets: ASSERTED (https://fi.linkedin.com/in/klausjulin). He has joined Verda and works on AI infrastructure. Quotes: "Building powerful and secure agents takes serious infrastructure." He names sandboxing, shareable storage and the "lethal trifecta". His test for agent-driven processes: "Try removing the agent for a while. If the process still runs..." This was not fetched directly; dates unknown.
+- Taste read: agents that do the actual work, not assist; security and sandboxing taken seriously.
