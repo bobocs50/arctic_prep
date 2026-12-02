@@ -4,6 +4,7 @@ All files fetched 2026-12-02. Each file is a verbatim copy of its source; first 
 
 | File | Source URL | Fetched |
 |---|---|---|
+| [QUICKSTART.md](QUICKSTART.md) | digest of pages cited inside | 2026-12-02 |
 | [_llms.txt.md](_llms.txt.md) | https://docs.verda.com/llms.txt | 2026-12-02 |
 | [account-account-and-access-account-creation.md](account-account-and-access-account-creation.md) | https://docs.verda.com/account/account-and-access/account-creation/index.md | 2026-12-02 |
 | [account-account-and-access-api-credentials.md](account-account-and-access-api-credentials.md) | https://docs.verda.com/account/account-and-access/api-credentials/index.md | 2026-12-02 |

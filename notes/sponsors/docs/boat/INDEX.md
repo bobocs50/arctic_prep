@@ -4,6 +4,7 @@ All files fetched 2026-12-02. Each file is a verbatim copy of its source; first 
 
 | File | Source URL | Fetched |
 |---|---|---|
+| [QUICKSTART.md](QUICKSTART.md) | digest of pages cited inside | 2026-12-02 |
 | [_llms.txt.md](_llms.txt.md) | https://docs.boat.dev/llms.txt | 2026-12-02 |
 | [account.md](account.md) | https://docs.boat.dev/account | 2026-12-02 |
 | [agent-auth.md](agent-auth.md) | https://docs.boat.dev/agent-auth | 2026-12-02 |

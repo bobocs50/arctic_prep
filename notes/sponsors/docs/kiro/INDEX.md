@@ -4,6 +4,7 @@ All files fetched 2026-12-02. Each file is a verbatim copy of its source; first 
 
 | File | Source URL | Fetched |
 |---|---|---|
+| [QUICKSTART.md](QUICKSTART.md) | digest of pages cited inside | 2026-12-02 |
 | [_llms.txt.md](_llms.txt.md) | https://kiro.dev/llms.txt | 2026-12-02 |
 | [billing-add-on-credits.md](billing-add-on-credits.md) | https://kiro.dev/docs/billing/add-on-credits.md | 2026-12-02 |
 | [billing-cancelling.md](billing-cancelling.md) | https://kiro.dev/docs/billing/cancelling.md | 2026-12-02 |
