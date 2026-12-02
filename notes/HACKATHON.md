@@ -99,10 +99,29 @@ Tick the challenges you're going for when submitting.
 | Transition VC | Investor | European climate/energy-transition VC |
 | Startup Foundation, Explore The North | Logos only | No description on the page |
 
-## Judges (names only; the page gives no titles or links)
+## Judges: who they are (VERIFIED in logged-in LinkedIn, Chrome, 2026-12-02)
 
-Natalie Chan · Vyacheslav Koliyanov · Louis Rosenthal · George Trushevskij · Kirill Makarov ·
-Alexander Fedchin · Klaus Julin · Martins Jurkans · Samuel Pitko · Inès Masson · Miha Pavlovič.
+The event page links only Natalie Chan's LinkedIn; the others were matched by name + sponsor in LinkedIn people search.
 
-Kirill Makarov is presumably the "Kirill (CTO, boat)" in the Boat rules (ASSERTED: first name matches only).
-Who represents which partner, and each judge's taste, is open until the judge research is done.
+| Judge | Side | LinkedIn headline / role | Judges what (inferred) |
+|---|---|---|---|
+| Vyacheslav Koliyanov | CREEM | CTO @ Creem, "the MoR for Indie Hackers & SaaS", Tallinn | Main track: CREEM integration depth |
+| Samuel Pitko | CREEM | Senior Product Engineer, Tallinn (creem.io/about) | Main track: working payments code |
+| Martins Jurkans | CREEM | "more with less, and faster", Riga; Customer Success at CREEM per creem.io/about | Main track: does it actually work for a merchant |
+| Kirill Makarov | Boat | co-founder @ boat (YC F26), Paris | Boat challenge, alone; main-track rooms likely |
+| Klaus Julin | Verda | "Building AI Cloud @ Verda", Helsinki | Verda challenge |
+| Alexander Fedchin | Verda | Software Engineer at Verda, Helsinki | Verda challenge |
+| Natalie Chan | Project A | Investor @ Project A, "13x hackathon winner", London ([in/nataliefwc](https://linkedin.com/in/nataliefwc), nataliechan.me) | Rooms + top 40 |
+| Miha Pavlovič | Project A | "Project A, DeepTech and DefenceTech", Munich | Rooms + top 40 |
+| Inès(-Rose) Masson | Transition | Investing @ Transition Ventures, France | Rooms + top 40 |
+| Louis Rosenthal | Iterate | Event production / Ops @ Iterate, Paris | Organiser side |
+| George Trushevskij | ? | LinkedIn "Georgy Trushevskiy": Founder at TRU Synth, applied AI, persistent agents & dev tools, SF Bay Area | Builder judge |
+
+Keenable has no judge on the list, though Keenable is half of the main-track requirement.
+
+**Natalie Chan, the one with the clearest taste on record (her own posts):** 13 hackathon wins; builds
+hardware/CAD tools (Bevell: photo to DXF/SVG; CADabra, 2nd of 47 at a Unicorn Mafia hack). Her post
+"what 13 wins taught me" says flashy demos are not a business, judges are "window shoppers", and the
+hard part is making it reliable, not the 6-hour demo; "Stop building. Start selling." At Project A she
+wants data centres, robots, biotech/techbio, software meeting the physical world. Gives a "How to win a
+hackathon" workshop. Expect her to probe: real users, does it work every time, is it more than a wrapper.
