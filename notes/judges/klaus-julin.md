@@ -25,3 +25,19 @@ Likely pet peeve: a GPU used decoratively, for something a hosted API call would
 - Frame it as European infrastructure: data stays in the EU, no US hyperscaler.
 - Name the buyer and the workflow you automate. Introist automated routine HR tasks, so automating repetitive B2B work is familiar ground for him.
 - Keep the demo working end to end. A consultancy founder notices duct tape.
+
+## Round 2: hackathon history and taste
+
+Searched 2026-12-02 (WebSearch/WebFetch only).
+
+- ASSERTED (search snippet of https://fi.linkedin.com/in/klausjulin, not fetched): Helsinki. He recently joined Verda to build "the European AI cloud". His posts cover AI agents, infrastructure, hiring, and Verda's $189M raise / unicorn status.
+- NOT FOUND: no hackathon he judged or entered, no GitHub, no talks. Searches for "Klaus Julin" with Verda, hackathon, judge, Wunderdog, Introist, github and talk returned only the LinkedIn profile. The Introist/Wunderdog/Aalto links remain ASSERTED.
+
+Taste: there is not enough evidence to infer any. Treat him as the Verda business/infra voice: European AI cloud, agents on GPUs. That role is ASSERTED from his headline, not from anything he has said about projects.
+
+## Round 3: full LinkedIn profile (read in Chrome, 2026-12-02, VERIFIED)
+
+LinkedIn: linkedin.com/in/klausjulin. Blog: https://kjulin.dev
+- Staff Software Engineer @ Verda since Aug 2026 ('building the full-stack AI cloud'). Still listed as co-founder & CTO of Introist (2022–). Wunderdog lead engineer (2016–21), tech lead Avarko, entrepreneur at QOCO Systems (2010–14).
+- About: 'Building software hasn't been this fun for a long time'; builds personal AI agents on the side and writes about it. Recent posts: at the Verda booth at Slush talking about agents.
+- **Taste:** senior engineer and repeat founder who builds agents himself. Read kjulin.dev before pitching; expect him to value a real agent architecture over a wrapper.

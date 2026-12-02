@@ -125,3 +125,11 @@ hardware/CAD tools (Bevell: photo to DXF/SVG; CADabra, 2nd of 47 at a Unicorn Ma
 hard part is making it reliable, not the 6-hour demo; "Stop building. Start selling." At Project A she
 wants data centres, robots, biotech/techbio, software meeting the physical world. Gives a "How to win a
 hackathon" workshop. Expect her to probe: real users, does it work every time, is it more than a wrapper.
+
+## Other tabs (Chrome, 2026-12-02)
+
+- **Teams:** 45 teams registered, ours is **First Light** (3 members; join code is on the Teams tab, not copied here).
+  Others include SPAM², Pride of the UK v3, Snowpiercer, We Have Mythos Access, Santa Claude, The London Mafia,
+  Spanish Mafia, Berkeley Baris Boys, Cold Start, Proof by Demo, Polar Knights, Git Happens… (several UK/Spain/Italy groups).
+- **Buzz:** ~26.6k impressions; NS27 LinkedIn post "1,500+ applicants"; Henri Bonamy (Iterate) post, 429 reactions.
+- **Pictures / Projects:** empty until the event.

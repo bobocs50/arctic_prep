@@ -52,3 +52,17 @@ Researched 2026-12-02 with WebSearch/WebFetch only.
 
 ## Gaps
 Winners/what-won for any Iterate event; Aaltoes 2026 leadership; NS27 founders beyond two staff.
+
+## Round 2
+Researched 2026-12-02, WebSearch/WebFetch only.
+- NS27 site is ns27hack.com; LinkedIn calls NS27 a nonprofit headquartered in Lapland (ASSERTED,
+  search summary of https://linkedin.com/company/ns27).
+- ns27hack.com names no people, lists only "Edition I: Arctic Express" (no earlier events), says
+  "backed by Anthropic, Lovable, Framer and others", gives no judging criteria (VERIFIED,
+  https://ns27hack.com). Vercel is not on that front page; the backers subpage was not read.
+- Gleb Ershov / Arturs Zustars: a search on both names with NS27 returned nothing relevant. Roles,
+  background and prior events remain UNKNOWN. Settle by asking them at check-in or reading their
+  LinkedIn profiles.
+- Mistral Worldwide Hackathon was run by the Iterate team with W&B, NVIDIA and AWS. Local winners
+  plus Mistral staff picks went on to a global final on 9 Mar (ASSERTED, search summary of
+  https://luma.com/mistralhack-paris). See notes/past-winners.md.

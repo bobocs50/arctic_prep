@@ -34,3 +34,21 @@ browser for title/company/link, then re-run this research.
 ## Update from LinkedIn in Chrome (2026-12-02, VERIFIED)
 
 See the judges table in ../HACKATHON.md; it supersedes the "unidentified" findings above.
+
+## Round 2: history and taste
+
+Searched 2026-12-02 with WebSearch/WebFetch only.
+
+- She is an investor at Transition, based in London, not France. She was previously at IRIS and Breega (Paris/London). Her bio says she "believes great companies are built as much around their people as their ideas" (VERIFIED, https://transition.vc/team).
+- Firm thesis (VERIFIED, https://transition.vc/): climate and deep tech. It expects the next big companies to be full-stack, combining hardware, software and frontier science in the physical world, and it backs "pragmatic optimists". Focus areas: AI and the physical world, energy, next-generation computing, climate resilience, industrials and robotics. It invests at pre-seed to Series A, with first cheques of about $1-8m, across the UK, Europe and the US. Portfolio: Applied Atomics, Olix, Invisix, Seneca (firefighting drones), Skye (industrial energy optimisation).
+- No deals she led, writing, podcasts or hackathon judging found.
+
+Taste (inference): her bio puts team quality first (VERIFIED wording). By firm thesis she will likely favour physical-world AI with a climate or energy-efficiency angle (ASSERTED).
+
+## Round 3: full LinkedIn profile (read in Chrome, 2026-12-02, VERIFIED)
+
+LinkedIn: linkedin.com/in/inesrosemasson (Inès-Rose Masson)
+- Early-stage VC @ Transition Ventures (2026–, London): AI at the intersection with the physical world.
+- Before: BREEGA (2026; Bondio €7.5M, BioOrbit $13.2M seed), Mirova private equity (Dexter €23M Series C), IRIS (Hopia, Qovery €11.3M seed, Popsink, Weefin €25M B).
+- Her deals include dev infra (Qovery, Popsink), so she can follow technical pitches.
+- **Taste:** physical-world and climate-adjacent AI; infra deals. Frame the build in terms of a real industry outcome.

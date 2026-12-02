@@ -33,3 +33,20 @@ browser for title/company/link, then re-run this research.
 ## Update from LinkedIn in Chrome (2026-12-02, VERIFIED)
 
 See the judges table in ../HACKATHON.md; it supersedes the "unidentified" findings above.
+
+## Round 2: history and taste
+
+Searched 2026-12-02 with WebSearch/WebFetch only.
+
+- Listed on the Project A team page, with LinkedIn https://www.linkedin.com/in/miha-pavlovic-896a24148/ (VERIFIED, https://www.project-a.vc/team). Role and bio are images or in a modal, so they could not be read. The DeepTech/DefenceTech and Munich details remain ASSERTED.
+- No writing, podcasts, deals or judging history found under his name.
+- Firm context (VERIFIED, https://www.project-a.vc/approach/defence-technologies and search results): Project A has invested in defence since about 2019. Its portfolio includes Quantum Systems, ARX Robotics and Black Semiconductor, and it led a EUR 7.5m round in Project Q (battlefield software). Its approach pages name physical-world intelligence, industrial autonomy, European resilience and frontier technologies. The firm has a resilience-tech newsletter at https://resiliencetech.project-a.com/.
+
+Taste (inference, ASSERTED, firm-level only): dual-use and physical-world autonomy, sovereignty and resilience framing, and hard technology with a procurement path.
+
+## Round 3: full LinkedIn profile (read in Chrome, 2026-12-02, VERIFIED)
+
+LinkedIn: linkedin.com/in/miha-pavlovic-896a24148
+- Senior Associate @ Project A since Sep 2025 (Munich), DeepTech & DefenceTech.
+- Before: credium (product manager, earlier founder's associate, 2024–25), Allianz X visiting analyst, Swiss Re working student, SURPLUS Equity Partners intern.
+- **Taste:** investor with an operator stint at a proptech data startup; defence/deep-tech focus. Will ask: market size, who pays, why now, defensibility.

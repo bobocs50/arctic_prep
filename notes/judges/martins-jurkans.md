@@ -22,3 +22,19 @@ Likely pet peeve: "we would add payments later," or a payment flow that is faked
 - Name the CREEM features you used (merchant of record, tax handling, subscriptions or usage billing) and why an AI-native product needs them.
 - Lead with a one-line value proposition and a price. He will judge the copy.
 - Mention any friction you hit with the CREEM API. Customer-success people value concrete feedback.
+
+## Round 2: hackathon history and taste
+
+Searched 2026-12-02 (WebSearch/WebFetch only).
+
+- Searches for "Martins Jurkans" / "Mārtiņš Jurkāns" find only other people (the politician Jānis Jurkāns and others). No hackathon, judging, GitHub, talk or X footprint found.
+- CREEM itself publishes no hackathon or community-showcase content on blog page 1. VERIFIED (https://www.creem.io/blog)
+- Taste (inferred from role only): a customer-success judge will likely reward a clear user problem, smooth onboarding/checkout UX, and a demo a non-engineer can follow. ASSERTED
+- To settle: his LinkedIn profile and activity.
+
+## Round 3: full LinkedIn profile (read in Chrome, 2026-12-02, VERIFIED)
+
+LinkedIn: linkedin.com/in/martinsjurkans
+- Technical Operations Specialist @ Creem since Jul 2026 (Tallinn).
+- Before: co-founder Decen.app (DeFi dashboard unifying wallets/exchanges/NFTs; owned vision, roadmap, UX), software engineer at ANIMAS leading Tendera.app (B2B SaaS structuring public-procurement data), social-media content producer (self-employed), Printful new-product project manager.
+- **Taste:** product + ops + content. Likely rewards a clear user, a clean story and something that would really run for a merchant.

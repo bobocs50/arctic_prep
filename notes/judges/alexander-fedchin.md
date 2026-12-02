@@ -31,3 +31,18 @@ Owner topic: judge Alexander Fedchin. Researched 2026-12-02 with web search/fetc
 ## Update from LinkedIn in Chrome (2026-12-02, VERIFIED)
 
 See the judges table in ../HACKATHON.md; it supersedes the "unidentified" findings above.
+
+## Round 2: hackathon history and taste
+
+Searched 2026-12-02 (WebSearch/WebFetch only).
+
+- NOT FOUND: no hackathon judged or entered, no GitHub, talks or posts found under "Alexander Fedchin" with Verda/DataCrunch/github/hackathon.
+- VERIFIED context (https://verda.com/blog/ai-developer-community-launch): Verda (DataCrunch, renamed Nov 2025) has launched a developer community and a Discord. Whether Fedchin is involved in either is unknown.
+
+Taste: there is not enough evidence to infer any. As a Verda engineer he will probably look at how a team actually uses Verda's GPUs and APIs. That is ASSERTED from his role only.
+
+## Round 3: full LinkedIn profile (read in Chrome, 2026-12-02, VERIFIED)
+
+LinkedIn: linkedin.com/in/alexander-fedchin
+- Software Engineer @ Verda since Aug 2026 (Helsinki). Before: solo full-stack freelancer for Tribe Networks' Staff Tribes (React/Meteor, Stripe funds-hold integration, +45% SEO), frontend internships at Simply Skills and Unfair Advantage.
+- **Taste:** early-career full-stack dev. Likely values a polished, working UI and a clean integration.

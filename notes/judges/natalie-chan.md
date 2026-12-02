@@ -27,3 +27,18 @@ She is a VC-side judge who follows the team from day one through the pitch, so s
 ## Update from LinkedIn in Chrome (2026-12-02, VERIFIED)
 
 See the judges table in ../HACKATHON.md; it supersedes the "unidentified" findings above.
+
+## Round 2: history and taste
+
+Searched 2026-12-02 with WebSearch/WebFetch only.
+
+- https://nataliechan.me/ returned HTTP 402 to WebFetch. The site could not be read, so nothing from it is recorded here.
+- Devpost (devpost.com/nataliefwc) returned 403. GitHub (github.com/nataliefwc) returned 404, so the handle there is not `nataliefwc`.
+- Web search for "Natalie Chan" with CADabra, Bevell or inkling found no match. Not on the Project A team page either (https://www.project-a.vc/team, VERIFIED absent as of today).
+- The 13 wins, Bevell, CADabra (2nd/47, Unicorn Mafia) and inkling remain ASSERTED (from the brief / LinkedIn in Chrome). None catalogued: no source read lists them. To settle: read nataliechan.me and her Devpost in a browser.
+
+Taste (inference, ASSERTED): a builder-judge who has won many hackathons and builds CAD and photo-to-vector tools. She will likely reward a working demo and technical depth over slides. This rests only on the brief's project list.
+
+## Round 3: full LinkedIn profile (read in Chrome, 2026-12-02, VERIFIED)
+
+Profile already read in round 1 (see HACKATHON.md). Current title: Technical Investment Analyst @ Project A. nataliechan.me currently shows 'deployment paused', so her project list could not be read.

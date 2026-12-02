@@ -24,3 +24,18 @@ Researched 2026-12-02. Listed on the hackathon page as logo only, with no descri
 - Treat them as ecosystem connectors (Slush, Junction, Wave), not as a cheque.
 - Ask about Slush and Junction follow-ons, Wave Ventures intros and Maria 01 desk space.
 - Mention Junction experience if you have it. It is their own hackathon.
+
+## Round 2
+- Wave Ventures closed a third fund of EUR 10M (previous one EUR 2M). Run by investors aged 25 and under.
+  Angel/pre-seed, often first institutional cheque in Nordic startups; up to EUR 300k per company;
+  10-20 teams a year. CEO Johannes Korpela (VERIFIED,
+  https://tech.eu/2026/06/16/wave-ventures-marks-decade-with-eur10m-fund-and-founder-grants/).
+- Wave Rebellion Grant: EUR 240k programme of grants plus partner credits for pre-idea or pre-funding
+  Nordic founders. Credit partners are AWS, Anthropic, Lovable, Modal and Verda (VERIFIED, same URL). Four of
+  these five are also Arctic Express partners, and this is the most direct follow-on for a team.
+- Thesis framing: AI is producing a new generation of young builders, and the Nordics risk losing them
+  to the US. Wave wants to write the first cheque (ASSERTED, search summary of
+  https://techfundingnews.com/wave-ventures-10m-fund-finland-under-25-vc-supercell-teenager/).
+- Slush, owned by Startup Foundation: CEO Noora Saksa since Jan 2026 (ASSERTED, search summary of
+  https://slush.org/newsroom/slush-org-newsroom-ceo-noora-saksa).
+- Startup Foundation's own CEO: a LinkedIn post mentions an interim CEO, but the name is unconfirmed. UNKNOWN.

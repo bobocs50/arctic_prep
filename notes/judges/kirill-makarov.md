@@ -57,3 +57,25 @@ Owner topic: judge Kirill Makarov. Researched 2026-12-02 with web search/fetch o
 - State the limits the way his own README does: what you measured, what you did not, the sample size.
 - Spend half the time on the live demo. Depth counts only if he can see it run.
 - Ask him for credits early and mention any agent-infra pain you hit. That is product feedback he can use.
+
+## Round 2: hackathon history and taste
+
+Searched 2026-12-02 (WebSearch/WebFetch only).
+
+- VERIFIED (https://github.com/luaroncrew?tab=repositories): 53 public repos. Several are hackathon entries: `ETHGlobal_Paris_project` (Jul 2023), `ETH_Global_Online_Loyo` + `Loyo` Solidity (Oct 2023), `ETH_Global_Brussels_Features_List` ("monorepo for a hackathon project", Jul 2024), `ETHGlobal_Cannes_submission` + `self-integration-ethglobal` (Jul 2025), `summer-vibe-hack` (Jul 2026). He is a repeat ETHGlobal competitor: at least four events from 2023 to 2025.
+- VERIFIED (https://github.com/luaroncrew/ETHGlobal_Cannes_submission): "ETH Global Cannes 2025 - Selfcare". Federated learning across hospitals to predict life expectancy, with a Node/Express and Next.js stack. The repo states no prize.
+- VERIFIED (https://github.com/luaroncrew/summer-vibe-hack): "Social wall for hackathon builders, powered by Mistral Vibe". Teams run a `/summer-vibe` skill to post their project. The README names no event and gives no result. ASSERTED: the Jul 2026 date and the name suggest a Mistral summer vibe hackathon (a Mistral Vibe Hackathon SF exists: https://luma.com/mistral-summer-vibe-hackathon-sf). The tool may have been built for an event rather than entered as a contestant.
+- NOT FOUND: no source ties him to a Mistral hackathon win. Searches for his name with "Mistral hackathon" and on the ETHGlobal showcase returned nothing. The "won a Mistral hackathon" claim stays ASSERTED/unverified.
+- VERIFIED (https://github.com/luaroncrew/vibetrader, 53 stars): his most-starred repo. It fine-tunes InstructPix2Pix to draw future candlesticks and reads BUY/SELL/HOLD from the drawing. The README leads with its caveats: 27.5% directional accuracy, two assets, one bearish window, no fees, no drawdown/Sharpe, "Not financial advice".
+- VERIFIED (repo list): forks of `claude-code`, `happy`, `happy-cli` (Claude Code on mobile), several "Made with Ariana IDE" repos (2025), a fork of `runnersbench` (GitHub Actions runner benchmarks, Nov 2026), and `boat-actions-probe-public`.
+
+Taste (inferred from the evidence above only):
+- He likes odd, playful ideas (drawing charts with an image-edit model) and reports the numbers honestly, limits included. Expect him to reward stated limits and penalise inflated claims.
+- He is an agent/dev-tool power user (Claude Code forks, Ariana, Mistral Vibe skills) and currently benchmarks CI runners. He will understand an agent-infra or benchmark demo, and he knows hackathon pace from ETHGlobal.
+
+## Round 3: full LinkedIn profile (read in Chrome, 2026-12-02, VERIFIED)
+
+LinkedIn: linkedin.com/in/luaroncrew
+- Co-founder @ Boat since Jul 2025 (Paris/remote), YC F26.
+- Before: software engineer Volvo Group (Lyon, 2023–25); full-stack at Ubikap (Angular/Node, API performance work); co-founder farswap (crypto trading optimisation, wrote a white paper, NEAR accelerator, pitched VCs); Yandex contract assessor rating CS search relevance.
+- **Taste:** quantitative, crypto/trading background plus search relevance. Rewards measured performance gains and honest numbers (fits the Boat rubric: 50% depth, 50% explanation/demo).
