@@ -39,7 +39,7 @@ Side challenges (Boat, Verda) do not help qualification.
 | 15:00 | Verda workshop |
 | 16:30–17:30 | Dinner |
 | **18:00** | **Submission deadline** |
-| 19:30 | Round 1 pitches, ~7 rooms × 8 teams |
+| **18:15** | Round 1 pitches, ~7 rooms × 8 teams (schedule moved from 19:30 on 2026-12-02; rules text still says 19:30) |
 | 20:00 | 14 finalists on stage |
 | 21:00 | Top 40 announced |
 
@@ -82,7 +82,7 @@ Tick the challenges you're going for when submitting.
 
 ## Credits and setup to do before Thursday
 
-- Anthropic: $50 Claude API credits per participant, active 3 Dec 08:00 – 6 Dec 23:59 Helsinki time,
+- Anthropic: **$100** (raised from $50 on 2026-12-02) Claude API credits per participant, active 3 Dec 08:00 – 6 Dec 23:59 Helsinki time,
   claimed through a form linked in the Resources tab (sign into the Console account first).
 - Lovable: credits via their hackathon playbook page (linked in Resources).
 - Framer: Pro free for a year, new users, sign up at framer.com/startups with partner "NS27".
@@ -145,3 +145,8 @@ hackathon" workshop. Expect her to probe: real users, does it work every time, i
 The invite (discord.com/invite/t96yNjetu, from Louis of Iterate) leads to Iterate's shared server, with one category per
 hackathon. The "🇫🇮 Arctic Express Hackathon" category has only #📣announcements, and it is still empty.
 #rules is locked for us. Expect the event channels to open at check-in.
+
+## Re-check 2026-12-02 evening
+
+Tracks unchanged: main track CREEM × Keenable, Boat, Verda. Keenable ideas still "Coming soon".
+Changed: Anthropic credits $50 → $100; first-round pitches 19:30 → 18:15 in the schedule (rules section still says 19:30).
