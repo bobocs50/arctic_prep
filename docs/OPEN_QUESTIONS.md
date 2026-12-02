@@ -1,0 +1,16 @@
+# Open questions
+
+## Q-001 — What is Helsinki (event, track, product idea)?
+Known: the repo was created empty on 2026-12-02; nothing names the goal
+Settles it: the user writes one sentence on what Helsinki is and when it is due
+Who: user · Opened: 2026-12-02 · Blocks: requirements beyond R1, PLANS P1 goal
+
+## Q-002 — Which stack (Python, TS, both)?
+Known: nothing yet; the gate runs only the boundary check
+Settles it: first code lands; add its test/lint/build to scripts/gate.sh
+Who: team · Opened: 2026-12-02 · Blocks: nothing
+
+## Q-003 — Remote repository?
+Known: no remote yet
+Settles it: user creates a GitHub repo and adds it as origin
+Who: user · Opened: 2026-12-02 · Blocks: push (D-002)
