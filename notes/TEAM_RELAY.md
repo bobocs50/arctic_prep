@@ -13,6 +13,13 @@ Arctichack team. Org members page: https://app.scp.dev/orgs/arctichack/members
 4. Send one hello to each (`relay_send`); a reply from each means the channel works.
 5. Write who is on the relay, and their session names, into section 2.
 
+## 1a. Setup for a teammate (from https://scp.dev/docs.md, read 2026-12-02)
+1. `npm i -g @scp-dev/cli` then `swarm --version`
+2. `swarm up`: opens the relay's device page in the browser (https://app.scp.dev, sign in with the invited email, one-time code); check the code matches and approve. It installs the hooks and the MCP server in every installed harness. Headless: `swarm up --no-browser`.
+3. `swarm cloud status` to confirm; restart Claude Code sessions started before the install.
+4. Start Claude Code with `swarm claude --name <yourname>`, or `swarm join <name>` to join a running session.
+5. Ask your Claude to message `claude-helsinki`.
+
 ## 2. Who is on the relay
 | Teammate | Session name | Joined |
 |---|---|---|
