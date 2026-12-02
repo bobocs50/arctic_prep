@@ -123,7 +123,7 @@ The event page links only Natalie Chan's LinkedIn; the others were matched by na
 | Louis Rosenthal | Iterate | Founder Louro Events (event production), Paris | Organiser side | Clear, confident, on-time pitch; demo that works on stage |
 | George Trushevskij | ? | Founder TRU Synth (persistent AI agents), SF | Builder judge | Persistent agents doing real business work end to end; clear architecture and honest limits; vivid demo |
 
-Keenable has no judge on the list, though Keenable is half of the main-track requirement.
+Keenable has no judge labelled on the list, but George Trushevskiy was Keenable's sponsor judge at Agentware (Nov 2026; see past-winners.md). He is probably Keenable's judge here too. ASSERTED.
 
 **Natalie Chan, the one with the clearest taste on record (her own posts):** 13 hackathon wins; builds
 hardware/CAD tools (Bevell: photo to DXF/SVG; CADabra, 2nd of 47 at a Unicorn Mafia hack). Her post

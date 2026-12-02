@@ -28,3 +28,15 @@ Researched 2026-12-02 with WebSearch/WebFetch only.
 
 ## What would settle it
 - Ask Iterate staff at the event, or find winner posts on Iterate's Instagram (@iterate_hack) or LinkedIn.
+
+## CREEM and Keenable as hackathon sponsors (searched 2026-12-02)
+
+**No past winners found for either.** A CREEM or Keenable sponsored hackathon with published winners has not turned up.
+
+- CREEM: no sponsored track, "Best use of CREEM" prize or winner found on Devpost, Luma or creem.io/blog. Ask at the 10:30 workshop.
+- Keenable: it sponsors with API credits and judges, not with its own tracks (search snippets, ASSERTED unless marked):
+  - **Agentware** (27–30 Nov 2026, https://www.agentwarehack.com): Keenable is a prize sponsor. Every builder gets $200 in credits, and the Research & Study and Browser Agent winners get $1,000 more. Judge J-30 is **"George Trushevskiy, Keenable · Sponsor judge"**. Winners are due 11 Dec 2026. VERIFIED (page read by a fetch agent, 2026-12-02).
+  - Also named as a sponsor (credits or silver) at Cutie Hack 2026, the DNAForge × MTC Berkeley AI×Biology hack and the HackPack course hack. A Keenable GTM person judges the Agent Attribution Hackathon (11–13 Dec). ASSERTED.
+  - Closest project to ours: "usefulness-search" (https://github.com/Ayobamiu/usefulness-search), from an innovation-intelligence hackathon in Berkeley, Oct 2026. It is a usefulness score and pricing layer on top of Keenable search, with simulated prices. No prize is recorded. VERIFIED (HN Showcase post).
+
+What Keenable rewards there: research agents and browser agents, meaning agents that read the web and do the legwork.
