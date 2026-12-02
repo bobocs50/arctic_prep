@@ -109,19 +109,19 @@ Tick the challenges you're going for when submitting.
 
 The event page links only Natalie Chan's LinkedIn; the others were matched by name + sponsor in LinkedIn people search.
 
-| Judge | Side | LinkedIn headline / role | Judges what (inferred) |
-|---|---|---|---|
-| Vyacheslav Koliyanov | CREEM | CTO @ Creem, "the MoR for Indie Hackers & SaaS", Tallinn | Main track: CREEM integration depth |
-| Samuel Pitko | CREEM | Senior Product Engineer, Tallinn (creem.io/about) | Main track: working payments code |
-| Martins Jurkans | CREEM | "more with less, and faster", Riga; Customer Success at CREEM per creem.io/about | Main track: does it actually work for a merchant |
-| Kirill Makarov | Boat | co-founder @ boat (YC F26), Paris | Boat challenge, alone; main-track rooms likely |
-| Klaus Julin | Verda | "Building AI Cloud @ Verda", Helsinki | Verda challenge |
-| Alexander Fedchin | Verda | Software Engineer at Verda, Helsinki | Verda challenge |
-| Natalie Chan | Project A | Investor @ Project A, "13x hackathon winner", London ([in/nataliefwc](https://linkedin.com/in/nataliefwc), nataliechan.me) | Rooms + top 40 |
-| Miha Pavlovič | Project A | "Project A, DeepTech and DefenceTech", Munich | Rooms + top 40 |
-| Inès(-Rose) Masson | Transition | Investing @ Transition Ventures, France | Rooms + top 40 |
-| Louis Rosenthal | Iterate | Event production / Ops @ Iterate, Paris | Organiser side |
-| George Trushevskij | ? | LinkedIn "Georgy Trushevskiy": Founder at TRU Synth, applied AI, persistent agents & dev tools, SF Bay Area | Builder judge |
+| Judge | Side | Role (LinkedIn) | Judges | What they want (summary of judges/<name>.md; mostly inferred) |
+|---|---|---|---|---|
+| Vyacheslav Koliyanov | CREEM | CTO @ Creem, ex-fintech head of eng, Tallinn | Main track | Payments correctness: verified, idempotent webhooks, no double charge, clean test/live split, event-driven. Hand-wavy payments hurt |
+| Samuel Pitko | CREEM | Senior Product Engineer @ Creem, Tallinn | Main track | Live demo early, real CREEM code path (checkout → webhook → unlock), finished-feeling checkout UX, honest about stubs. Keenable + CREEM in one loop |
+| Martins Jurkans | CREEM | Technical Operations @ Creem, Tallinn | Main track | Beyond a checkout button (subscriptions, usage/credits, license keys); one-line value prop + a price; clear copy; something that would really run for a merchant |
+| Kirill Makarov | Boat | Co-founder @ Boat (YC F26), Paris | Boat challenge; main-track rooms likely | Boat as the engine (fork/snapshot, many VMs), baseline + rerunnable bench, honest limits, odd technical ideas |
+| Klaus Julin | Verda | Staff SWE @ Verda, Introist CTO, Helsinki | Verda challenge | Real agent architecture, not a wrapper; agents that do the work ("remove the agent: does the process still run?"); sandboxing/security; GPU only where needed |
+| Alexander Fedchin | Verda | Software Engineer @ Verda, Helsinki | Verda challenge | Polished working UI, clean integration (thin evidence) |
+| Natalie Chan | Project A | Technical Investment Analyst @ Project A, "13x hackathon winner", London ([in/nataliefwc](https://linkedin.com/in/nataliefwc)) | Rooms + top 40 | Reliability over flashy demo, more than a wrapper, who pays; visible progress through the day; physical-world/frontier angle a plus |
+| Miha Pavlovič | Project A | Senior Associate, DeepTech & DefenceTech, Munich | Rooms + top 40 | Market size, who pays, why now, defensibility; resilience/sovereignty framing |
+| Inès(-Rose) Masson | Transition | Early-stage VC @ Transition Ventures, London | Rooms + top 40 | Team quality first; real industry outcome; physical-world/climate AI; can follow infra pitches |
+| Louis Rosenthal | Iterate | Founder Louro Events (event production), Paris | Organiser side | Clear, confident, on-time pitch; demo that works on stage |
+| George Trushevskij | ? | Founder TRU Synth (persistent AI agents), SF | Builder judge | Persistent agents doing real business work end to end; clear architecture and honest limits; vivid demo |
 
 Keenable has no judge on the list, though Keenable is half of the main-track requirement.
 
@@ -131,6 +131,26 @@ hardware/CAD tools (Bevell: photo to DXF/SVG; CADabra, 2nd of 47 at a Unicorn Ma
 hard part is making it reliable, not the 6-hour demo; "Stop building. Start selling." At Project A she
 wants data centres, robots, biotech/techbio, software meeting the physical world. Gives a "How to win a
 hackathon" workshop. Expect her to probe: real users, does it work every time, is it more than a wrapper.
+
+## Main track: what to prioritise (synthesis of rubric + judges above)
+
+Rubric is flat (5 × 20), so the order below comes from what the main-track judges stress. Four of them
+weigh the same thing from different angles: a real, working loop, not slides. Keenable has no judge, so
+its 20% integration share is scored by people who know CREEM best.
+
+1. **A demo that runs end to end, live, every time.** Covers "demo" and "technical execution" (40 pts) and is
+   the first thing Natalie, Samuel, Louis and Klaus look for. Freeze scope early; rehearse the 1:30 path.
+2. **Real CREEM, done correctly.** Test-mode checkout → signed webhook → state change (access/credits) on screen;
+   idempotent handler. Go past a button: subscriptions, usage/credit billing or license keys (Vyacheslav, Samuel, Martins).
+3. **Keenable inside the core loop, not bolted on.** Search drives what gets sold or charged (e.g. agent searches,
+   then bills per result). Both must be central for the integration 20.
+4. **Business logic in one line.** Who pays, a concrete price, why now (Martins, Miha, Natalie, Inès).
+   Traction scores nothing; don't spend time on it.
+5. **Honesty about limits.** Say what is stubbed; no invented numbers (Samuel, Kirill, George, Natalie).
+6. **Creativity last.** It is 20 pts but no main-track judge leads with it; an agent that does real work
+   (Klaus, George) is the novelty that also scores elsewhere.
+
+Open: which judges sit in our round-1 room is unknown; the idea itself is Q-001.
 
 ## Other tabs (Chrome, 2026-12-02)
 
