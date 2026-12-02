@@ -84,3 +84,7 @@ LinkedIn: linkedin.com/in/luaroncrew
 
 - GitHub luaroncrew: VERIFIED (https://github.com/luaroncrew). Pinned repos are vibetrader (Python, 53 stars) and 0xCollateral-protocol (TypeScript). Neither has a description, and there is no recent agent work in public.
 - No personal posts found. For his company's messaging, see notes/sponsors/boat.md Round 4.
+
+## Round 4: GitHub repos read 2026-12-03 (github.com/luaroncrew, public API)
+- vibetrader (53 stars), VERIFIED from README: fine-tunes an image diffusion model on candlestick charts to draw future candles; reports backtests with the weak number stated openly (27.5% directional accuracy). Confirms the taste for technically odd ideas with measured results.
+- Other repos: several ETHGlobal hackathon submissions, clawra-marketplace, boat-actions-probe-public.

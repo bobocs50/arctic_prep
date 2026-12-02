@@ -42,3 +42,6 @@ Taste (inference, ASSERTED): a builder-judge who has won many hackathons and bui
 ## Round 3: full LinkedIn profile (read in Chrome, 2026-12-02, VERIFIED)
 
 Profile already read in round 1 (see HACKATHON.md). Current title: Technical Investment Analyst @ Project A. nataliechan.me currently shows 'deployment paused', so her project list could not be read.
+
+## Round 4: GitHub 2026-12-03
+- github.com/nataliefwc returns 404 on the public API; no repos read.

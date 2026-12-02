@@ -61,3 +61,15 @@ LinkedIn: linkedin.com/in/georgy-trushevskiy (spelled Georgy Trushevskiy). Mutua
   - HACKERA: World Cup scouting multi-agent, claims 81% accuracy
   - oracle-society and oracle-world-explorer: agents in Gaussian-splat 3D worlds with gesture control
 - Taste read: a serial hackathon builder who likes autonomous multi-agent systems with a vivid demo, 3D/visual flair, and agents that hold real identities and tools.
+
+## Round 4: GitHub repos read 2026-12-03 (github.com/gtrush03, public API)
+
+- **keenable-takehome** (Oct 2026), VERIFIED from its README: "Search, with a clock", his take-home for **Keenable's Founding GTM role**. He ran Keenable's live API against seven rival search APIs.
+  - Where he says Keenable wins: the `query_time` fence (point-in-time search). Results that gave the outcome away: 1 of 70 with the fence vs 10–37 of about 70 for rivals; useful pre-event results per top 10: 0.4 (no fence) → 4.3 (`query_time`). His lead use case: fintech backtests without lookahead.
+  - Where he says Keenable loses: questions about now, 23 of 39 vs Exa 39 of 39.
+  - He found a product bug (a 2022 page served 2024 text under the fence) and labels every number MEASURED, MODEL or CITED.
+- **keenable-pilot-desk** (Sep 2026), VERIFIED: runs a prospect's queries through Keenable's Search API and returns a pilot verdict (latency, expected source in top 3, freshness, point-in-time runs).
+- **synth-order-desk** (Sep 2026 hackathon), VERIFIED: ask → check → explicit approval → act → remember; a proof index with receipts for every sponsor tool.
+- Whether he now works for Keenable is not established (ASSERTED at most). He is the judge who knows Keenable best.
+- Taste (inference from these repos): measured evidence over claims, honest statement of limits, explicit approval before actions, each sponsor tool given a concrete job with a receipt. Point-in-time search is what he thinks makes Keenable special.
+- Consequence for us: ideas that depend on very fresh results lean on Keenable's weak side; ideas that use `query_time` / Time Machine lean on its strong side.

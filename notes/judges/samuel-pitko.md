@@ -44,3 +44,6 @@ Searched 2026-12-02 (WebSearch/WebFetch only).
 LinkedIn: linkedin.com/in/spitko
 - Senior Product Engineer @ Creem since Jan 2026 (Tallinn). Before: frontend engineer at Rush Street Interactive (online gaming, 2024–26, React/Angular), freelance (2022–24), Accountor HR (React Native app on Azure backend), OSINT-unit software engineer during Finnish conscription (React, Vue, Docker, Linux).
 - **Taste:** product/frontend engineer. Expect attention to the checkout UX and whether the flow feels finished.
+
+## Round 4: GitHub repos read 2026-12-03 (github.com/spitko, public API)
+- skills-marketplace (Jan 2026, "Claude Skills Marketplace", Next.js + Supabase starter README), plus Rust repos (pwn-subgraph, osrs, advent-of-code). No hackathon write-ups. Weak signal: interest in marketplaces for agent skills.
