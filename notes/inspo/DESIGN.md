@@ -1,4 +1,172 @@
-# Frontend
+# Design inspo
+
+Copied 2026-12-02 for reuse; reference only, not Helsinki's design. Ids like D-/Q- below belong to body-explained, not this repo.
+
+## Sources
+| Here | From |
+|---|---|
+| body-explained-frontend/ | bigberlin2/body-explained/frontend_references (same files as firstmate/projects/body-explained/frontend_references) |
+| body-explained-brand/ | bigberlin2/body-explained/docs/brand |
+| firstmate/artem-reference-1440x900.png | firstmate/data/diaphana-step1/artem-reference-1440x900.png |
+| Section A below | bigberlin2/body-explained/docs/DESIGN.md |
+| Section B below | bigberlin2/body-explained/docs/FRONTEND.md |
+
+## A. Design (from bigberlin2/body-explained/docs/DESIGN.md)
+
+<!--
+Status: current - changes when the look changes; tokens here are what web/ uses
+Checked against: 068ae8e
+-->
+
+### 1. Direction
+Calm, light, lavender liquid glass with a particle body, modelled on glendonC's seorak site (frontend_references/12, 13), with the live-room layout of equipped (frontend_references/01-03). Medical without hospital coldness: soft, readable, trustworthy. Evidence per repo: notes/DESIGN_SURVEY.md.
+
+**Update 2026-11-28 (knee demo):** the field is now the saturated violet of equipped (frontend_references/16-22), not this light lavender; exact colours, glass, pills and mark colours are in docs/FRONTEND.md section 4, which wins where the two differ. The glass recipes below (5, 5.1-5.3) still hold. Second mark colour is blue, not yellow (D-019).
+
+### 2. Stack
+- React 19 + TypeScript + Vite (matches human-atlas, notes/HUMAN_ATLAS.md).
+- Plain CSS with custom properties and CSS Modules. No Tailwind, no UI kit: every glendonC web repo does this (notes/DESIGN_SURVEY.md).
+- motion (Framer Motion successor) for UI transitions; three.js for 3D.
+- Icons: lucide-react.
+
+### 3. Type
+| Role | Font | Weights | Notes |
+|---|---|---|---|
+| Display + body | Figtree | 300, 400, 500 | seorak; headline 300-400, large, tight leading |
+| Mono (labels, ids, timings, code) | IBM Plex Mono | 400, 500 | seorak, siterra, 1321 |
+
+Load via @fontsource (`@fontsource/figtree`, `@fontsource/ibm-plex-mono`). Never above 500. Eyebrow labels: mono, uppercase, tracking .14em.
+
+### 4. Colour (from seorak.app CSS, VERIFIED 2026-11-28)
+```css
+--field: #fbfbfc;               /* page */
+--ink: #121317;
+--muted: rgba(18,19,23,.58);
+--faint: rgba(18,19,23,.40);
+--hairline: rgba(18,19,23,.08);
+--accent: #a896d4;              /* lavender; alt #b9a8e0 */
+--mesh: radial-gradient(120% 78% at 50% -10%, rgba(168,150,212,.32) 0%, transparent 56%),
+        radial-gradient(72% 56% at 6% 0%,   rgba(150,182,222,.30) 0%, transparent 52%),
+        radial-gradient(72% 56% at 94% -2%, rgba(228,196,214,.28) 0%, transparent 52%),
+        linear-gradient(180deg, #f5f2fa 0%, #fbfbfc 50%, #f6f3fb 100%);
+```
+Medical marks on top of this: damaged `#e23d2d` (1321 stop red), important `#3b5bdb` (blue, D-019: F13 draws the ligaments yellow), unclear status `#f5b82e` on cards and rings only. Use them only for marks, never for chrome.
+
+### 5. Liquid glass (the clean buttons)
+No framework: it is plain CSS. Four layers: a gradient fill with a white highlight, a gradient rim drawn with the mask-composite border trick, inset highlight shadows, and backdrop blur.
+```css
+--glass-fill: radial-gradient(132% 92% at 16% -14%, rgba(255,255,255,.6) 0%, rgba(255,255,255,0) 46%),
+  linear-gradient(168deg, color-mix(in srgb, var(--accent) 16%, rgba(255,255,255,.72)) 0%,
+                  rgba(255,255,255,.5) 48%, rgba(248,248,252,.46) 100%);
+--glass-rim: linear-gradient(145deg, rgba(190,198,214,.5) 0%, rgba(255,255,255,.95) 30%,
+  rgba(206,198,220,.46) 50%, rgba(255,255,255,.92) 70%, rgba(186,194,212,.5) 100%);
+--glass-shadow: 0 14px 34px rgba(15,18,28,.12), 0 1px 0 rgba(255,255,255,.72) inset, 0 -1px 0 rgba(255,255,255,.4) inset;
+--glass-blur: blur(26px) saturate(135%);
+--glass-fill-live: /* selected chip: accent 40% -> 20% */;
+--glass-glow: 0 0 0 1px color-mix(in srgb, var(--accent) 42%, transparent), 0 8px 22px color-mix(in srgb, var(--accent) 28%, transparent);
+
+.glass { position: relative; isolation: isolate; border: 0; border-radius: 14px;
+  background: var(--glass-fill); box-shadow: var(--glass-shadow);
+  backdrop-filter: var(--glass-blur); -webkit-backdrop-filter: var(--glass-blur); }
+.glass::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px;
+  background: var(--glass-rim);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude; pointer-events: none; }
+.glass.is-live { background: var(--glass-fill-live); box-shadow: var(--glass-shadow), var(--glass-glow); }
+```
+#### 5.1 Where the buttons come from (1321)
+No framework and no library. glendonC writes them by hand in plain CSS in his repo glendonC/1321 (commit fd774b8):
+- `src/styles/buttons.css`: `.button`, `.button-primary`, `.button-accent` and `.button-quiet`
+- `src/styles/tokens.css` lines 79-99: the `--glass-*` tokens
+- `src/styles/studio/identity.css` ~line 97: the gradient rim, drawn with `mask-composite: exclude`
+
+The trick has three parts: (1) inset white top highlight and dark bottom shadow, (2) a soft drop shadow, (3) a translucent white gradient with `backdrop-filter` blur and saturation.
+```css
+.button { position: relative; display: inline-flex; min-height: 42px; align-items: center;
+  padding: 0 18px; border-radius: 12px; font-size: .9rem; font-weight: 500; letter-spacing: .01em;
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.8), inset 0 -1px 2px rgba(19,54,52,.1), 0 14px 34px rgba(5,31,26,.14);
+  transition: transform 160ms ease, background-color 160ms ease, color 160ms ease; }
+.button:hover, .button:focus-visible { transform: translateY(-1px); }
+.button-primary { background: linear-gradient(135deg, rgba(255,255,255,.94), rgba(255,255,255,.72)), rgba(255,255,255,.72);
+  backdrop-filter: blur(18px) saturate(1.4); -webkit-backdrop-filter: blur(18px) saturate(1.4); }
+.button-quiet { border: 1px solid var(--line-strong); background: rgba(255,255,255,.52);
+  box-shadow: inset 0 1px rgba(255,255,255,.8), 0 8px 22px rgba(22,29,27,.05); }
+/* 1321 glass shadow for panels */
+--glass-shadow: inset 0 1px 1px rgba(255,255,255,.72), inset 0 -1px 2px rgba(23,59,58,.08), 0 18px 55px rgba(26,70,66,.12);
+--glass-blur-compact: 16px; --glass-saturation-compact: 1.35;   /* buttons, chips */
+--glass-blur-panel: 30px;   --glass-saturation-panel: 1.7;      /* panels */
+```
+For our lavender look, swap the teal-tinted shadow colours for the seorak values above and keep the shape. The glass only shows if there is something behind it to blur (the mesh gradient and particles).
+
+#### 5.2 The glass nav pill ("Method" on a blue sky, frontend_references/14)
+Source: glendonC/1321 `src/styles/header.css` `.nav-link:hover` and `.cta-link`. The trick is a **radial white spot in the top-left** (a light reflection) over a diagonal white gradient, with a 1px white border, the glass shadow, and a strong backdrop blur and saturation.
+```css
+.nav-link { min-height: 32px; padding: 0 11px; border: 1px solid transparent; border-radius: 11px;
+  font-size: .84rem; letter-spacing: .01em; transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease; }
+.nav-link:hover, .nav-link[aria-current="page"] {
+  border-color: rgba(255,255,255,.5);
+  background: radial-gradient(circle at 22% 8%, rgba(255,255,255,.72), transparent 30%),
+              linear-gradient(135deg, rgba(255,255,255,.34), rgba(255,255,255,.1));
+  color: rgba(255,255,255,.96);
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.72), inset 0 -1px 2px rgba(23,59,58,.08), 0 18px 55px rgba(26,70,66,.12);
+  backdrop-filter: blur(22px) saturate(1.55); -webkit-backdrop-filter: blur(22px) saturate(1.55); }
+
+/* stronger CTA pill */
+.cta-link { min-height: 38px; padding: 0 16px; border: 1px solid rgba(255,255,255,.7); border-radius: 11px;
+  background: radial-gradient(circle at 22% 0%, rgba(255,255,255,.95), transparent 32%),
+              linear-gradient(135deg, rgba(255,255,255,.74), rgba(255,255,255,.34));
+  box-shadow: inset 0 1px 1px rgba(255,255,255,.86), inset 0 -1px 2px rgba(25,55,54,.1), 0 14px 38px rgba(16,57,61,.16);
+  backdrop-filter: blur(28px) saturate(1.7) brightness(1.05); }
+/* hover: fade in a brighter ::before (gradients cannot be transitioned), lift 1px, saturate(1.9) brightness(1.12) */
+```
+It only looks like liquid glass over a coloured, blurry background (1321 uses a sky photo or WebGL atmosphere). For us that background is the lavender mesh plus the particle body.
+
+#### 5.3 Dark glass panels over a 3D scene (glendonchin.com, frontend_references/11, 15)
+Source: the live CSS of https://glendonchin.com, read 2026-11-28. These panels are simpler than the 1321 ones: a dark navy fill at about 48% alpha, a 1px inner white edge drawn with `inset 0 0 0 1px`, a deep drop shadow, and blur(18px) saturate(150%). The site is built with three.js, using `InstancedMesh` and `PointsMaterial` for the particle animals. Its font is Aspekta (a variable font, 100-900).
+```css
+--glass: #0d101c7a;  --glass-hover: #121626a3;  --glass-edge: #ffffff29;
+--glass-active: #ffffff29; --glass-active-edge: #ffffff52;
+--ink: #f3f5fb; --ink-dim: #f3f5fbb8; --ink-faint: #f3f5fb7a;
+--radius: 10px; --control: 36px; --ease: cubic-bezier(.22,1,.36,1);
+.panel { border-radius: var(--radius); background: var(--glass);
+  box-shadow: inset 0 0 0 1px var(--glass-edge), 0 20px 50px #00000040;
+  backdrop-filter: blur(18px) saturate(150%); -webkit-backdrop-filter: blur(18px) saturate(150%); }
+.showcase { /* the project card */ background: var(--glass);
+  box-shadow: inset 0 0 0 1px var(--glass-edge), 0 24px 60px #0000004d;
+  backdrop-filter: blur(22px) saturate(150%); transition: opacity .35s var(--ease); }
+.segmented .is-active { background: var(--glass-active); box-shadow: inset 0 0 0 1px var(--glass-active-edge); }
+```
+Use this dark glass for the side panel and info cards that sit on top of the 3D body in live doctor mode. Use the light glass (5, 5.1, 5.2) for buttons and chips on the lavender pages.
+
+Nav: a 48px square mark + a 48px pill (padding 5px 7px, radius 13px) + a 48px menu, all glass (seorak `navMark`, `navPill`).
+
+### 6. Shape and space
+- Radii: buttons and cards 14px, small controls 10px, chips pill (999px).
+- Spacing: 4, 8, 12, 18, 28, 34 (seorak); page padding 56px desktop, 20px mobile.
+- Hairlines over shadows for tables; glass only for floating things.
+
+### 7. Motion
+- Default ease `cubic-bezier(.25,.1,.25,1)` (seorak); entrances `cubic-bezier(.22,1,.36,1)` (1321, siterra, isogon).
+- Durations 140 / 220 / 320 ms; camera moves 900-1800 ms.
+- Enter: fade up 4-6px; press scales to .97 (many-minions, mercature, albedian).
+- Words follow the frame by 120 ms with 20 ms per line (albedian) for board text.
+- Respect prefers-reduced-motion.
+
+### 8. 3D and the particle body
+- Body in three.js from human-atlas meshes, drawn as points (frontend_references/03, 11, 12): sample mesh vertices into a `BufferGeometry` of points, small dark dots on the light field, depth fade.
+- Marked structures switch from points to a solid glowing mesh in the mark colour; the rest stays as faint particles. That contrast is the wow moment.
+- seorak checks WebGL support and hides the canvas on screens under 820px; we do the same with a static SVG fallback.
+
+### 9. Layout per mode (D-009)
+- Live doctor mode: equipped room layout (frontend_references/01). Left: F13 diagram + marking tools. Right: particle body. Bottom bar: glass pills (Send to patient, style, stop).
+- Agent progress: exulanica / verifier pattern (frontend_references/06, 07): step list with mono timings, checker rows with pass/withheld tags.
+- Home exploration: seorak hero (frontend_references/12): big Figtree headline in plain words, particle body centre, question chips on the right ("Why did this happen?", "Simpler please") as glass buttons, the selected one live.
+- Age styles: equipped board (frontend_references/02): same content as Sketch, Cartoon, Words.
+
+### 10. Copy
+Sentence case, calm, second person, short. Mono uppercase only for small labels. No medical jargon without its plain version beside it.
+
+## B. Frontend (from bigberlin2/body-explained/docs/FRONTEND.md)
 
 <!--
 Status: current - changes when a phase, the look or the flow changes
@@ -7,7 +175,7 @@ Owner: frontend lane (Philipp). Decided with Philipp on 2026-11-28.
 
 The whole frontend in one place: the idea, the one stage and its phases, the look in detail, every reference, the 3D plan, the build steps, and the brief for firstmate (section 11).
 
-## The flow and the rules now (D-031, D-033 to D-037)
+### The flow and the rules now (D-031, D-033 to D-037)
 
 Decided by Philipp on 2026-11-28 (evening). This is the current word; where a section below says something else, this wins.
 
@@ -41,7 +209,7 @@ Decided by Philipp on 2026-11-28 (evening). This is the current word; where a se
 
 **How far it is built** (on `philipp_ui`, 2026-11-28 late evening, read from the code, not all seen on screen): 1 and 2 are built. 3: the three buttons and the two parts are there; the old buttons, the switches card and the slider are gone. 4 is built. 5: a deck beside the knee and an ask box are there; `All slides`, the ten-slide limit and the replay of the recorded visit in the deck are not. The visit is recorded with its moments (`web/src/stage/recording.ts`); playing it back is not wired into the stage yet.
 
-## The library of explanations (D-037)
+### The library of explanations (D-037)
 
 Decided by Philipp on 2026-11-28 (late evening). Problems and treatments are not pages or cases to pick: they are entries in one library, and every entry plays on the same stage with the same controls.
 
@@ -63,7 +231,7 @@ How the live visit uses it: the whole see-through person while the doctor greets
 
 To add an entry: write it in `web/src/stage/library.ts` with its region, words, parts and two players; the players may use the treatment scripts' format (`server/treatments/`, D-029). The take-home replaying an entry the same way is not built yet.
 
-## Live flow now (D-030)
+### Live flow now (D-030)
 
 Decided by Philipp on 2026-11-28. This overrides sections 3.2, 3.2a (the 2D geometry), 3.2b and 3.2c below where they differ. One 3D knee stays on screen; there is no 2D drawing step.
 
@@ -83,7 +251,7 @@ The doctor does three things: **click** (what the talk is about), **talk** (the 
 - Dropped: the 2D marking stage, pen strokes, the `Show in 3D` handoff. The F13 drawing may stay as a take-home extra.
 - Open: an orthopaedist checks the three drags and the treatment steps (Q-018).
 
-### Two parts: Problem, then Treatment (Philipp, 2026-11-28)
+#### Two parts: Problem, then Treatment (Philipp, 2026-11-28)
 The live visit is split into two clearly separate parts on the same stage, built on Vitor's branch `treatment-stage` (the treatment panel and the tunnels, graft, screw and button in the 3D knee), with the 2D step removed.
 
 - **Part 1, the problem.** Starts by itself when the live visit starts: the microphone and the live transcript run in real time, and the doctor only talks, clicks and drags. It covers steps 1 to 3 above (the problem, what is broken, what no longer works). Nothing about treatment is on screen yet.
@@ -91,7 +259,7 @@ The live visit is split into two clearly separate parts on the same stage, built
 - **Part 2, the treatment.** The stage changes visibly (its own heading and treatment panel): the doctor picks the treatment, the steps play in the 3D knee as they talk, and the same drag shows the knee holding again. Then `Finish visit` leads to the take-home.
 - Removed from the flow: `MarkPhase`, `SketchBoard` and the `Mark the drawing` phase, with their buttons (`Show in 3D`, `Stay in 2D`, `Clear drawing`, `Back to drawing`).
 
-## Redirect (2026-11-28, Philipp): what is built now
+### Redirect (2026-11-28, Philipp): what is built now
 
 This section overrides the rest of the file where the two differ (D-021). The walkthrough and sections 3, 6.3-6.6, 7a and 8 below describe the earlier plan and are kept for reference until they are rewritten.
 
@@ -126,7 +294,7 @@ This section overrides the rest of the file where the two differ (D-021). The wa
 5. **Look:** colours stay in `web/src/styles/tokens.css` as custom properties, so a new palette drops in there; nothing sits at the bottom of the stage: the anatomy credits are in the README, not on the page (decided by Philipp).
 6. **Where structures are found:** `web/src/body3d/findings.js` (plain rules over the doctor's words) decides what is marked; `POST /api/live/prompt` adds the doctor's short note and the plain-word facts when it answers; `POST /api/live/answer` answers questions (with the boxes of its slides) and `POST /api/live/summary` writes the summary of `Your visit`; both read the visit the stage sent under its own id. When either does not answer, the stage uses only the doctor's own sentences and labels that as a sample.
 
-## 0. Walkthrough: the product, step by step
+### 0. Walkthrough: the product, step by step
 
 One stage, no page changes. Section numbers point to the detail below.
 
@@ -162,7 +330,7 @@ One stage, no page changes. Section numbers point to the detail below.
 
 **Stage demo** (D-019): a partial ACL tear, front view; a teammate plays the doctor and speaks a rehearsed English script into a real mic; the patient side reads Polish; the sample transcript is the fallback button.
 
-## 0a. Core idea: pinned sentences (D-025)
+### 0a. Core idea: pinned sentences (D-025)
 
 **Nothing the doctor says gets lost: every sentence is pinned to the part of the body it was about.**
 
@@ -172,11 +340,11 @@ One stage, no page changes. Section numbers point to the detail below.
 - **At home**: tapping a part opens "What your doctor said about this" (its pinned sentences, translated), then `Ask more`. The take-home summary and the transcript timeline are built from the same anchors.
 - **Data**: the frontend keeps `segments: [{ t, text, partIds }]` (partIds = F13 `data-part` names) and sends them to `/api/live/prompt` (CONTRACTS.md); marks go to the 3D view by id.
 
-## 1. The idea in one paragraph
+### 1. The idea in one paragraph
 
 Focus (D-017): the knee MRI result talk at the orthopaedist or sports doctor. Knee only (ACL tear, meniscus). A patient hears "partial ACL tear" once and goes home with questions. diaphana is **one continuous 3D stage**: a particle human stands in the middle; when the doctor talks, the body flies to the knee, the F13 drawing of exactly this problem appears, the doctor circles what is torn and it glows in 3D. At home the patient opens the same stage and keeps asking: each question flies the camera to the part it is about and answers right there. What stays unclear flows back to the doctor's view. Doctors explain once; patients see through.
 
-## 2. One stage, no pages, no links
+### 2. One stage, no pages, no links
 
 One URL, one stage. The phases flow into each other like a pipeline: the body, the cards and the camera carry over and transition in place. No route changes, no new tabs, no slides or carousels (ref 22). No links: `Finish visit` moves on to the visit code and the take-home on the same stage (3.3). Texting the code to the patient's phone comes later.
 
@@ -195,9 +363,9 @@ One URL, one stage. The phases flow into each other like a pipeline: the body, t
 
 Two ways in (D-017): the doctor's live visit, or "I have my MRI report" in the Profile phase (pasted text) which runs the same flow with `source: "report"` (CONTRACTS.md).
 
-## 3. Each phase in detail
+### 3. Each phase in detail
 
-### 3.1 Profile (refs 16, 03, 20)
+#### 3.1 Profile (refs 16, 03, 20)
 - **Top**: left a dark pill `PREV ■`, a pale pill `NEXT →` (arrow in a white chip); right a white pill `CLOSE ■`. Centre title in Figtree 300-400: "Lukas" in white + " · Left knee" in white 60 %. A small mono label "SAMPLE PATIENT".
 - **Centre**: the particle human (section 6) with **rings** around the knee, one per topic, coloured by status: green understood, amber unclear, white not opened. Rings are bands of brighter particles around the limb (as on ref 16's joints), slowly rotating.
 - **Left column**, heading "Left knee" then topic cards (dark violet glass): title (ACL tear / Meniscus / Surgery or physio / Recovery), status line with a dot (● Understood, ▲ Unclear, ○ Not opened), right-aligned "n / m", a footer line ("Asked 2 questions"), and a segmented progress bar (white segments, amber for unclear). The not-opened card uses a dashed border (ref 16 "Branching Recursion").
@@ -206,7 +374,7 @@ Two ways in (D-017): the doctor's live visit, or "I have my MRI report" in the P
 - **First visit**: before any data, the liquid-glass menu (ref 20) floats right: header "New visit" with no step count, rows with icon + label + value: Patient · Lukas (sample), Case · Left knee, **Doctor speaks · English**, **Patient reads · Polski**, `Try the demo instead ›`; the focused row is a solid white pill. The two languages are set here, at the start: *Doctor speaks* sets speech-to-text (`en-US`) and the `language` of `/api/live/prompt`; *Patient reads* sets `/api/live/translate` `to`, and the `language` of answers, summary and suggestions (D-019 demo: English → Polish). Both stay visible as small pills on the stage and can be changed any time.
 - Numbers are SAMPLE until Home logs real events: marked so in the data, not on screen (D-031).
 
-### 3.2 Live (refs 01, 03, 06, Clio)
+#### 3.2 Live (refs 01, 03, 06, Clio)
 1. **Enter**: pressing Start live visit dissolves the Profile cards (fade + 6 px drop, staggered 40 ms), the body stays. The right column becomes the profile cards only; the left column becomes an empty "Topics" list.
 2. **Listening**: a bottom bar rises: the **audio ribbon** (section 7) across the full width, under it the last 2-3 transcript bubbles, a pulsing live dot and a mono timer `00:42`. A glass pill `Stop`.
 3. **Topics fill**: as the transcript mentions a structure, a topic card slides into the left list (fade up 6 px, 220 ms) with status "Mentioned".
@@ -215,7 +383,7 @@ Two ways in (D-017): the doctor's live visit, or "I have my MRI report" in the P
 6. **Then 3D**: the pill `Show in 3D` (enabled once something is marked): the card slides to the left column, the body flies to the knee (6.3), the F13 knee model fades in between the Atlas bones, and every mark appears on its mesh with glow + tear effect + healthy ↔ torn slider (6.5). Marks changed afterwards in 2D update the 3D live.
 7. **Next**: the pill `NEXT →` (pale, white arrow chip) ends the live part: the ribbon sinks, the marking tools fade, and the stage carries on into the hand-over (3.3) with everything in place. Later (not now): the code texted to the patient's phone.
 
-### 3.2a How a mark works (decided by Philipp: speech fills, the doctor can edit)
+#### 3.2a How a mark works (decided by Philipp: speech fills, the doctor can edit)
 A mark = **which part** (geometry) + **what kind** (pen colour) + **what is wrong** (the doctor's words).
 - **Which part**: a tap hits exactly one `g[data-part]`. A circle becomes a polygon; a part counts when at least 50 % of its sample points lie inside. If several parts count, the smallest with the most overlap wins and chips offer the others (`ACL ✓ · Femur · Medial meniscus`) to correct with one tap. Paint with `querySelectorAll` (femur is two groups).
 - **What kind**: red pen = damaged, blue pen = important (D-019).
@@ -226,7 +394,7 @@ A mark = **which part** (geometry) + **what kind** (pen colour) + **what is wron
   `{ id: "anterior_cruciate_ligament", partId: "anterior-cruciate-ligament", kind: "damaged" | "important", severity: "partial" | "complete" | null, note: "partly torn", said: [{ t: 42, text: "This band here is partly torn" }] }`
   `severity` drives the tear effect (6.5): partial = the gap goes halfway, complete = through, null = glow only. It comes from the note's words (Gemini in `/api/live/prompt`, or the chip), never invented.
 
-### 3.2b The four chapters of the live visit (D-028)
+#### 3.2b The four chapters of the live visit (D-028)
 The middle of the visit follows the patient's questions. Each chapter keeps the doctor's sentences pinned to its parts (D-025) and is reachable again at home.
 
 | # | Patient question | What the stage shows | Doctor's input |
@@ -240,7 +408,7 @@ How: the GLBs are fixed meshes with no joints, so three.js moves the lower leg (
 Rules: no label on screen (D-031 replaced the visible "Illustration, movement exaggerated"); no millimetres or degrees on screen; nothing about this patient the doctor did not say; an orthopaedist checks the animations before the demo.
 Build order: chapters 1 and 2 fully, 3 as a simple version without movement, 0 if time is left. The 3D knee belongs to the 3D lane (request in LANES.md).
 
-### 3.2c The doctor's pen drives the chapters (D-028)
+#### 3.2c The doctor's pen drives the chapters (D-028)
 The 2D drawing is the doctor's notepad. They draw and talk as usual; each kind of stroke starts a chapter of 3.2b, so there are no buttons to press.
 
 | Stroke on the 2D | Means | 3D shows |
@@ -264,18 +432,18 @@ Example:
 - An unclear stroke gets chips: `Movement?` · `Surgery?` · `Just a mark`.
 - The sketch stays: the patient takes home this drawing as "Your doctor's sketch" next to the 3D, each stroke with the sentence said with it (D-025).
 
-### 3.3 Open your visit, then the take-home (captain, 2026-11-28)
+#### 3.3 Open your visit, then the take-home (captain, 2026-11-28)
 What is built is described in the Redirect at the top (2, "Open your visit" and "Take-home"); this section only names the order, so the two cannot drift apart.
 1. `Finish visit`: the doctor's side shows the visit code (sample: 481729) beside the whole body.
 2. `Hand over to <name>`: the same sheet asks the patient for the code; `Open` opens the take-home, a wrong code says so quietly.
 3. The take-home, one screen: the knee on the left, the deck on the right (the problem, the treatment, then what is asked), the ask box under it, three one-line boxes at the foot.
 
-### 3.4 Ask (ref 21 for the box, ref 22 for the rule)
+#### 3.4 Ask (ref 21 for the box, ref 22 for the rule)
 The ask box and the slides it fills are described in the Redirect (2, "Take-home"). Kept here because the code cites it:
 - **Suggested questions for the knee** (questions patients really have; the answers come from the backend, never hardcoded):
   What is the ACL? / Where exactly is it torn? / What is the kneecap and what does it do? / How did this happen? / Was it something I did? / Will it heal by itself? / Do I need surgery? / What happens in surgery? / How long until I can walk, run, do sport again? / What can I do now, what should I avoid? / Will it hurt more later? / Can it happen again? / What does this word on my report mean? / What should I ask my doctor next time?
 
-## 4. The look
+### 4. The look
 
 **Field (refs 16-22)**: saturated violet, not the light lavender of the older DESIGN.md (this file wins for the knee demo). Base `#7b6fd8`, a lighter top `#9b90f0`, soft blurred blobs (radial gradients of `#a99cf5` and `#5e52c4`, 40-60 % alpha) drifting very slowly; a faint particle dust in the background.
 
@@ -287,7 +455,7 @@ The ask box and the slides it fills are described in the Redirect (2, "Take-home
 **Marks** (D-019): damaged `#e23d2d`, important `#3b5bdb` (blue: F13 already draws the ligaments yellow), unclear status `#f5b82e` on cards and rings only (never on the drawing), understood `#3ddc97`. Only for marks and status, never chrome.
 **Motion**: entrances `cubic-bezier(.22,1,.36,1)`, 220-320 ms; camera 900-1800 ms; press scale .97; respect `prefers-reduced-motion` (fades only, no camera flights).
 
-### 4a. Brand
+#### 4a. Brand
 
 The mark is the "one-line knee": one stroke that reads as a bent knee and as the letter d (picked by Philipp, 2026-11-28). It was drawn for this project; the word beside it is Figtree Medium turned into outlines. Colours are the palette's own: ink `#1a1638`, violet `#5b47d6`, lilac `#e4dcff`.
 
@@ -300,7 +468,7 @@ The mark is the "one-line knee": one stroke that reads as a bent knee and as the
 
 The older `assets/diaphana.svg` is no longer shown anywhere.
 
-## 5. References (frontend_references/, table in its README)
+### 5. References (frontend_references/, table in its README)
 
 | Ref | Use it for |
 |---|---|
@@ -317,18 +485,18 @@ The older `assets/diaphana.svg` is no longer shown anywhere.
 | Clio repo | Live audio ribbon + transcript (section 7) |
 | Human Atlas repo | The body and knee bones (section 6) |
 
-## 6. 3D: Human Atlas + F13 together
+### 6. 3D: Human Atlas + F13 together
 
-### 6.1 Who does what
+#### 6.1 Who does what
 Human Atlas (github.com/ashemag/human-atlas, notes/HUMAN_ATLAS.md; code MIT, anatomy CC BY 4.0: keep its ATTRIBUTION credit visible in a small mono footer) is the **space**: the whole body and the real knee bones (femur, tibia, fibula, patella, muscles). It has **no cruciate ligaments or menisci** (Q-011). F13 is the **explanation**: the drawing of exactly this injury, and the GLB built from it with one mesh per part (CONTRACTS.md "Pictures and 3D pipeline"). Neither replaces the other.
 
-### 6.2 Particle body and the assemble transition (refs 17-19, must-have)
+#### 6.2 Particle body and the assemble transition (refs 17-19, must-have)
 - Ship a slim pack, not the ~33 MB model: a body point cloud (30-60k points sampled over the atlas surface, weighted by area) + the knee-region meshes only, cut out like `tools/extract_heart.py` does for the heart.
 - `THREE.Points` with a ShaderMaterial: per point `start` (random in a tall column around the body, wider sideways), `target` (surface point), `delay` (0-0.6 s by height + noise). Progress `t` eases with `cubic-bezier(.22,1,.36,1)`, 1.4-2.0 s total. Frame 2 of the ref: the ring points reach their height first, scattered sideways, then everything settles.
 - Points: 1.2-2 px, additive blending, white with a lilac tint, alpha by depth; a slow idle drift (simplex noise, ±0.003). Rings: denser, brighter bands in the status colour.
 - The same shader runs **dissolve** (reverse) and **morph** (target = another shape).
 
-### 6.3 The zoom: peel the body down to what this knee needs (decided by Philipp)
+#### 6.3 The zoom: peel the body down to what this knee needs (decided by Philipp)
 Human Atlas shows only the parts that are needed and removes the rest, as an animation (its Systems panel, played as a story). About 3-4 s:
 1. **Whole body** as particles.
 2. **Clear away**: systems not needed for the knee (organs, vessels, nerves, head, upper body, the other leg) dissolve into particles that drift off, staggered by distance from the knee. The left leg stays.
@@ -339,13 +507,13 @@ Human Atlas shows only the parts that are needed and removes the rest, as an ani
 - The reverse rebuilds the layers: the breadcrumb `Knee › Leg › Body` in Ask, and `Knee` -> `Leg` adds the muscles back first.
 - Which atlas structures count as "needed" comes from a small list per case (knee: the four bones + muscles/tendons attaching at the knee), checked against `atlas.json` names, never guessed.
 
-### 6.4 Matching by name
+#### 6.4 Matching by name
 A question about a structure the atlas has (kneecap, femur, a muscle) lights the atlas mesh; one it lacks (ACL, meniscus) lights the F13 part.
 - F13 SVG uses `data-part="anterior-cruciate-ligament"`; the GLB node and manifest `name` are the same id slugged with underscores (`anterior_cruciate_ligament`: lowercase, every character outside a-z0-9 becomes `_`). Map with `partId.replaceAll("-", "_")`, and read display names from the manifest `label`; never hard-code names (Vitor's agents, 2026-11-28).
 - That match only holds when the GLB is built from the **same** drawing the doctor marked: build it from the `svg` that `/api/live/prompt` returns (or the same normal-knee request), never from a differently worded request.
 - The plain request "anterior view of the human knee joint, labelled" returns the same textbook diagram every time with: femur, tibia, fibula, patella, articular cartilage, lateral and medial meniscus, anterior and posterior cruciate ligament, lateral and medial collateral ligament. Atlas names for the bones are matched by label, not by id.
 
-### 6.5 Showing the damage in 3D (decided by Philipp: glow + tear effect)
+#### 6.5 Showing the damage in 3D (decided by Philipp: glow + tear effect)
 No 3D model of the injury itself: F13 draws an injury freehand (13-18 s, no `data-part` groups), svg2mesh can only inflate what the SVG names, and Human Atlas has no ACL or menisci. So F13 always draws the **normal** knee (`/api/live/prompt` returns a normal-anatomy `f13Prompt`), and the problem travels as `marks` (`{ partId, kind, note }`). The frontend renders the damage on the named mesh:
 - **Glow**: the marked mesh turns `#e23d2d` with an emissive pulse (1.2 s), the rest dims.
 - **Tear**: a shader cuts a gap across the mesh at its middle (or where the note says, if the backend gives a position later); `partial` = the gap goes about halfway across the band; fibres fray out as particles drifting from the gap edges.
@@ -353,7 +521,7 @@ No 3D model of the injury itself: F13 draws an injury freehand (13-18 s, no `dat
 - **Label**: the note ("partial tear", from the doctor's mark, never invented) as a glass label anchored on the mesh.
 - Optional 2D extra: an F13 drawing of the injury as a picture in the patient's caption only, loaded in the background, never in 3D.
 
-### 6.6 What F13 can draw for the knee (measured by Vitor's agent, 82 calls)
+#### 6.6 What F13 can draw for the knee (measured by Vitor's agent, 82 calls)
 - Exactly **two fast diagrams** with `data-part` groups; the wording only picks one, part names cannot be steered.
   - **Front (the demo, D-019)**: femur, tibia, fibula, patella, anterior-cruciate-ligament, posterior-cruciate-ligament, medial-collateral-ligament, lateral-collateral-ligament, medial-meniscus, lateral-meniscus, articular-cartilage.
   - **Side / section**: femur, tibia, patella, articular-cartilage, meniscus, joint-capsule, patellar-ligament, quadriceps-tendon, synovial-fluid, synovial-membrane. No ACL. Use it as a second tab only.
@@ -361,7 +529,7 @@ No 3D model of the injury itself: F13 draws an injury freehand (13-18 s, no `dat
 - `femur` is **two** `<g data-part="femur">` groups: paint marks with `querySelectorAll`, never `querySelector`.
 - Labels are always English (`labelLanguage: "en"`); the text sits inside `<g data-label="<partId>">`, so swap or overlay our own translated text per part.
 
-## 7. Live audio: the Clio reference
+### 7. Live audio: the Clio reference
 
 Clio (github.com/inin-zou/Clio, a Big Berlin Hack project; **no licence: re-implement, do not copy**). Read `frontend/app/page.tsx` `VoiceRibbon` (~470-497) and the live transcript in `HeroCall` (~605-645, `TranscriptBubbleView` 692-725), `frontend/app/globals.css` "Voice ribbons" (~734-753) and "Transcript (chat-bubble layout)" (~668-732).
 
@@ -370,7 +538,7 @@ Clio (github.com/inin-zou/Clio, a Big Berlin Hack project; **no licence: re-impl
 - **Ours is better**: amp follows the microphone (Web Audio `AnalyserNode`, RMS smoothed over ~120 ms, mapped to 4-22); silence falls back to Clio's slow drift. Only the speaking voice's ribbon swells.
 - **Transcript**: bubbles under the ribbon; 9 px mono uppercase label (speaker + `m:ss`), 13 px body, line-height 1.55, radius 14 with the speaker-side corner 4; doctor bubbles light glass, patient bubbles faint; consecutive turns merged; a pulsing live dot (`#3ddc97`).
 
-## 7a. Live translation (decided by Philipp: a step after Live)
+### 7a. Live translation (decided by Philipp: a step after Live)
 
 The doctor speaks their language; the patient reads it live in theirs.
 - **Pick**: at the start, in the visit menu (3.1): `Doctor speaks` and `Patient reads`; afterwards two small glass pills on the stage, `EN → PL` (list: German, English, Turkish, Arabic, Ukrainian, Russian, Polish). Demo (D-019): doctor speaks English, patient reads Polish.
@@ -380,7 +548,7 @@ The doctor speaks their language; the patient reads it live in theirs.
 - **Without the route**: the transcript shows the original only; nothing breaks.
 - Later: read the translation aloud (Gradium, no owner yet).
 
-## 8. F13 drawings on the stage
+### 8. F13 drawings on the stage
 
 - Insert the SVG inline after sanitising (reuse `frontend/src/lib/sanitizeSvg.ts`); every `g[data-part]` is tappable, labels are `g[data-label]`.
 - **Draw-in**: each path gets `stroke-dasharray = length`, `stroke-dashoffset` animates to 0, staggered by part (60 ms), 700 ms each; fills fade in after; labels fade in last.
@@ -388,7 +556,7 @@ The doctor speaks their language; the patient reads it live in theirs.
 - F13 keeps no memory between requests (PLATFORM_CONSTRAINTS.md): reuse the visit's knee SVG for most answers and only switch the highlight; ask F13 for a new picture only for a new concept (an everyday example). Show the caption text first, then draw the SVG in; F13 takes about 1-3 s.
 - While F13 works: a slim mono step list (refs 06, 07): `plan 0.8s · draw 1.9s · check · 3D` with ticks.
 
-## 9. Data and APIs (CONTRACTS.md)
+### 9. Data and APIs (CONTRACTS.md)
 
 | Need | Route | State |
 |---|---|---|
@@ -400,7 +568,7 @@ The doctor speaks their language; the patient reads it live in theirs.
 
 Never invent anatomy labels or medical facts; every sample text is flagged as sample in the data and code, never on screen (D-031). No real patient data.
 
-## 10. Build steps (firstmate starts with step 1)
+### 10. Build steps (firstmate starts with step 1)
 
 | Step | What | Done when |
 |---|---|---|
@@ -413,7 +581,7 @@ Never invent anatomy labels or medical facts; every sample text is flagged as sa
 | 5 | **MRI report way in.** "I have my MRI report" → paste → same flow (`source: report`) | A pasted sample report opens the marked knee |
 | 6 | **Real APIs** as Vitor's lane ships them (9) | Sample fallbacks still work with no keys |
 
-## 11. Brief for firstmate
+### 11. Brief for firstmate
 
 ```text
 Project: diaphana (repo mmd-art/body-explained), branch philipp_ui, folder web/.
