@@ -1,5 +1,13 @@
 # CREEM
 
+> ## ⭐ CREEM's 3 core features for this hackathon (read in docs/creem/, 2026-12-02)
+> 1. **Customer Credits + usage meters**: a balance per customer; credit, debit, reverse, freeze; meters count usage events and charge from credits; auto-refill. The way to bill agents per call. (credits-usage-metering.md)
+> 2. **Agent sandbox**: one call with no API key gives an agent its own test store and a `creem_test_` key; a human claims it later with a token. (test-mode-sandbox.md, "Start Without an Account")
+> 3. **Agentic Marketplace**: AI agents search CREEM listings, buy, and get a license key, file or credits; owner sets spending limits; selling is invite-only (ask support@creem.io / the 10:30 workshop). (llms-full.md)
+>
+> Basics: products (one-time, subscription, seats, trials, pay-what-you-want), hosted/embedded checkout, subscriptions (upgrade, pause, cancel), card-on-file charges, webhooks, license keys, discounts, customer portal. As merchant of record CREEM handles tax, invoices, refunds, payouts. Fee 3.9% + $0.40. Test card 4111 1111 1111 1111.
+
+
 Owner topic: CREEM as a main-track sponsor: company, product surface, what to build with it.
 Researched 2026-12-02 with WebSearch/WebFetch. Facts carry VERIFIED (source) or ASSERTED.
 Workshop: Thu 3 Dec 10:30 (see notes/HACKATHON.md).

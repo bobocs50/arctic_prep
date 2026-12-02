@@ -1,5 +1,13 @@
 # Keenable
 
+> ## ⭐ Keenable's 3 core features (what makes it more than Tavily)
+> 1. **SELECT**: SQL over the live web. Returns a table where every cell cites its source page. $0.10 per query, seconds to minutes. (docs/keenable/04-select.md)
+> 2. **Time Machine**: what a page or search looked like at a past date (`as_of`, `/versions`). Early access: ask at the 11:30 workshop. (05-time-machine.md)
+> 3. **Monitors**: watch a page or search and get a signed webhook when it changes. Free up to 100. (06-monitors-webhooks.md)
+>
+> Plus basics: Search, Fetch, SDKs (Py/TS/Go/Rust), MCP, CLI. Agents can also pay Keenable per request (x402 USDC, ZeroClick). Keenable does **not** sell your product; that is CREEM.
+
+
 Owner topic: Keenable as a main-track sponsor: company, product surface, what to build with it.
 Researched 2026-12-02 with WebSearch/WebFetch. Facts carry VERIFIED (source) or ASSERTED.
 Workshop: Thu 3 Dec 11:30 (see notes/HACKATHON.md).
