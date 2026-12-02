@@ -10,4 +10,5 @@ Decisions and questions are owned by docs/ (DECISIONS.md, OPEN_QUESTIONS.md); po
 | [judges/](judges/) | One file per judge: identity, links, taste, how to pitch | Event rules (HACKATHON.md) | A judge is met or a fact checked |
 | [sponsors/](sponsors/) | One file per sponsor: product, API, people, ideas | Judges | Docs or people change |
 | [organizers.md](organizers.md) | NS27, Iterate, Aaltoes and their past events | Event rules | New info |
+| [tracks/](tracks/) | Per-sponsor track predictions, reference YC startups and 1000+ star repos, idea seeds, winning patterns | The idea choice (Q-001) | Challenges revealed at 09:00 |
 | [inspo/DESIGN.md](inspo/DESIGN.md) | Design references from bigberlin2 and firstmate, with sources | Helsinki's own design | A reference is added |
