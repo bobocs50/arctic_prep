@@ -23,3 +23,21 @@
 **Test at 09:30 before committing:** does Keenable return recent posts from several sites, including Reddit, for one real product?
 
 **Backup:** "Fix what you own": snap a photo of a broken device, get the fix with sources; passes all three no-brainer points; existing tools not yet checked.
+
+## Detail added later on 2026-12-03 (discussion, still not decided)
+
+**What Keenable searches for** (the agent writes the queries after reading the product page):
+1. People asking for a tool ("is there a tool that…").
+2. People unhappy with a competitor ("alternative to X", low-star reviews). Likely the strongest group: they already pay for such a tool.
+3. People describing the pain without naming a tool.
+4. Feature requests on competitors' repos.
+5. Comparison and "best of" pages and their comments.
+
+**Per row:** who, where (link), when, what they need, how ready to buy.
+
+**How the lead is reached** (agent prepares, human sends; no automatic posting):
+- Reply in the thread: always possible; build first.
+- Email: only an address the person published themselves; build second if time. EU privacy law: cold email to private persons is shaky (not legal advice).
+- LinkedIn: skip; behind a login, username matching is guesswork. Show a profile link only if the person links it themselves.
+
+**Optional demo extra:** the personal link opens a small page made for that person ("You asked about X…") with the CREEM checkout below.
