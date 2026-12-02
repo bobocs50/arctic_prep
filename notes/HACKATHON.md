@@ -1,5 +1,12 @@
 # Arctic Express Hackathon (NS27)
 
+> ## 📌 What makes an idea a no-brainer (Philipp, 2026-12-02; how Diaphana won Big Berlin Hack)
+> 1. **A problem everybody faces.** No niche; understood in seconds.
+> 2. **A no-brainer solution that works in the demo, with a polished, clean UI.**
+> 3. **Tailored a little to the judges' opinions.**
+>
+> "It's not that hard." Check every idea against these three before the rubric.
+
 > ## 📌 The rubric: check every idea and every hour of work against this
 > 100 points, 20 each (VERIFIED, Resources tab):
 > 1. **Technical execution**: does it work, is the code solid?
