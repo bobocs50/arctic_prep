@@ -9,6 +9,7 @@
 # Context
 
 Helsinki. What the project is, is still open (Q-001). Plan: docs/PLANS.md.
+Design: glendonC style (D-004); recipes in notes/inspo/DESIGN.md.
 
 # Citation
 

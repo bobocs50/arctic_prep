@@ -14,3 +14,8 @@ Who: team · Opened: 2026-12-02 · Blocks: nothing
 Known: no remote yet
 Settles it: user creates a GitHub repo and adds it as origin
 Who: user · Opened: 2026-12-02 · Blocks: push (D-002)
+
+## Q-004 — Which glendonC palette: light lavender glass (seorak) or saturated violet (equipped)?
+Known: notes/inspo/DESIGN.md section A.1 describes both; body-explained switched to violet for its demo
+Settles it: user picks one, looking at notes/inspo/body-explained-frontend 12-16
+Who: user · Opened: 2026-12-02 · Blocks: colour tokens only
