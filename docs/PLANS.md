@@ -10,6 +10,7 @@ Done when: open (Q-001).
 Steps:
 - [x] Harness installed (D-001)
 - [ ] Settle Q-001
+- [ ] Research (waits for the other session to finish): repos that fit the sponsors and the likely tracks, YC startups that built the same thing, and past winners on https://hallofhackss.com/; one note per topic in notes/, facts VERIFIED or ASSERTED. Needs the sponsor list (Q-001)
 - [ ] 2026-12-03: add teammates to the SCP relay (arctichack org) and start talking over it (notes/TEAM_RELAY.md 1)
 Log:
 - 2026-12-02: harness installed, yolo mode (D-002)
