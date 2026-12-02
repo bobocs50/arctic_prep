@@ -49,3 +49,12 @@
 - Relatable in the room: every team ships a project that evening and has no customers. Demo on another team's project or a judge's product.
 - Business answer to "who pays?": a cut of each sale we bring, so we earn only when the builder earns.
 - Say "ready to sell in test mode in a minute"; going live needs a human to verify the account.
+
+## Sharper version (Philipp, 2026-12-03): test whether an idea is worth building
+
+- Who: solo builders and small unfunded teams, not startups with a sales team.
+- Question answered: "Is anyone going to pay for this?"
+- Evidence level 1 (Keenable): are people asking? Posts with sources; zero is also an answer.
+- Evidence level 2 (CREEM): will they pay? A personal checkout link per person; a payment or refundable pre-order is the proof.
+- Works before the product is finished: paste a landing page or a description.
+- Open for the team: demo on a finished project (a sale) or an unbuilt idea (a refundable pre-order).
