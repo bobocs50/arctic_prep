@@ -139,3 +139,9 @@ hackathon" workshop. Expect her to probe: real users, does it work every time, i
   Spanish Mafia, Berkeley Baris Boys, Cold Start, Proof by Demo, Polar Knights, Git Happens… (several UK/Spain/Italy groups).
 - **Buzz:** ~26.6k impressions; NS27 LinkedIn post "1,500+ applicants"; Henri Bonamy (Iterate) post, 429 reactions.
 - **Pictures / Projects:** empty until the event.
+
+## Discord (read in Chrome, 2026-12-02)
+
+The invite (discord.com/invite/t96yNjetu, from Louis of Iterate) leads to Iterate's shared server, with one category per
+hackathon. The "🇫🇮 Arctic Express Hackathon" category has only #📣announcements, and it is still empty.
+#rules is locked for us. Expect the event channels to open at check-in.
