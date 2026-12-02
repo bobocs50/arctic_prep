@@ -41,3 +41,11 @@
 - LinkedIn: skip; behind a login, username matching is guesswork. Show a profile link only if the person links it themselves.
 
 **Optional demo extra:** the personal link opens a small page made for that person ("You asked about X…") with the CREEM checkout below.
+
+## Positioning (Philipp, 2026-12-03): for everyone who builds, not only startups
+
+- Pitch opener: "Building got easy. Selling didn't."
+- Typical GTM software assumes a sales team, a CRM and a payment setup. Ours needs only a URL: CREEM supplies the checkout (legal seller, tax), Keenable supplies the people asking.
+- Relatable in the room: every team ships a project that evening and has no customers. Demo on another team's project or a judge's product.
+- Business answer to "who pays?": a cut of each sale we bring, so we earn only when the builder earns.
+- Say "ready to sell in test mode in a minute"; going live needs a human to verify the account.
