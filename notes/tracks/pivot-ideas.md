@@ -55,3 +55,15 @@ The user's brief: use all of CREEM and all of Keenable, the hard part is CREEM, 
 - Buyers exist (ASSERTED, vendor pages via search summary, not opened): [HeroDevs](https://www.herodevs.com/support/services) sells drop-in patched releases of end-of-life libraries from a private registry, price on quote. [Seal Security](https://techcrunch.com/2024/02/13/seal-security-wants-to-make-open-source-vulnerability-remediation-easy) sells drop-in replacements with the fix ported back, and raised a $7.4M seed. Both use human engineers and sales quotes; ours is an agent with a public price.
 - Why it differs from the fix-bots (Corgea, ZeroPath, Tolmo): they fix one customer's code under a subscription. This makes one fix and sells it many times.
 - Unknown: selling on the Marketplace is invite-only and "agent pays" is still rolling out (notes/tracks/creem.md); ask CREEM today. Fallback: the buying agent uses a normal test checkout. A store must pass CREEM's category check when claimed; whether security patches pass is not checked. Whether a port can be done live in a demo is untested; pick one small known case.
+
+## Round 5 (2026-12-03, about 11:55): the user asked for new ideas, not more security
+
+Bar set by the user: a no-brainer, a real problem, something people would buy, YC proof. All three come from the Round 2 table above (YC names VERIFIED there). Nothing decided (Q-005).
+
+| # | Problem | Idea | YC proof | Keenable | CREEM | Unknown |
+|---|---|---|---|---|---|---|
+| 1 | You are about to spend thousands on a used car and cannot tell if it is a trap | Paste the listing link; get a report: known faults for that model and year, recalls, fair price against comparable listings, and how this listing changed over time | Carsabi (W12), Jerry (S17) | SELECT for comparable listings and faults with sources; Time Machine for the listing's history; Monitors for a price drop | One paid report per car; packs for dealers | Whether Keenable indexes car listing sites; Time Machine access |
+| 2 | You cannot tell if a flat's rent is fair | Paste the listing; comparable rents with sources and the listing's history | FlatX (S22), RentHop (S09), Rezi (W17) | same pattern | One paid report | Same index question; weaker reason to pay |
+| 3 | You cannot tell if a shop or seller is a scam | Paste the link; verdict with evidence, including what the site said before | Alterya (S22), Smyte (W15) | Search, Fetch, Time Machine | Per check | Consumers rarely pay for this |
+
+Claude's pick: 1. People already pay for car history reports (Carfax, carVertical; from Claude's memory, not checked, not YC). Those use registry data and need the VIN; ours works from the listing link and the open web.

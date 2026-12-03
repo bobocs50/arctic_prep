@@ -100,3 +100,22 @@ Rubric is 5×20: tech · both tools central · business logic · creativity · d
 - [ ] Q&A bank: why not just Stripe, why agents, what is defensible, how CREEM webhooks are handled, what Keenable gives that Google does not, the first 10 customers.
 - [ ] The 2-min YouTube video and public repo (no pre-event commits) are submitted by 18:00, with credits in the README.
 - [ ] Final (3 min + 1): same spine, plus 30 s of "how it scales" and 30 s of tech depth.
+
+## 6. Winners at the most competitive hackathons (added 2026-12-03, about 11:50)
+
+Why: the user asked for a record of what wins where the field is strongest. VERIFIED = page read in Chrome that day; ASSERTED = search summary only.
+
+| Event | Winner | What it was | Status |
+|---|---|---|---|
+| TreeHacks 2026 (Stanford, 36 h, about 1,000 hackers picked from 15,000+ applicants, $500k in prizes) | Grand prize **Shepherd** | Motorized smart cane for blind people; detects obstacles and steers the user with computer vision. Judging criteria: creativity, technological complexity, social impact | VERIFIED https://stanforddaily.com/2026/02/15/12th-annual-treehacks/ |
+| same | fetch.ai prize **HackOverflow**; Ecopreneurship prize **ZoneZero** | HackOverflow: a Stack Overflow for AI agents, so agents get answers to common problems at once | VERIFIED same URL |
+| HackMIT 2026 | Grand prize **Peel** | Low-cost optical tester that checks whether a medicine is authentic, paired with an "AI evidence engine". Also 1st in Elastic's track. $8,000 | ASSERTED https://www.rit.edu/news/rit-student-wins-hackmit-low-cost-medicine-testing-device |
+| Cal Hacks (Nov 2024 edition) | 1st overall | Music generated from brainwaves (Stanford team) | ASSERTED https://stanforddaily.com/2024/11/20/stanford-students-win-cal-hacks/ |
+| UiPath AgentHack 2026 (1,400 registered, 333 teams submitted, 31 finalists) | Grand prize **Gauntlet** | A red agent that changes its attack every round against a blue target agent; every successful attack becomes a permanent regression test. Judged on business impact, platform usage, technical execution, completeness, creativity, presentation | VERIFIED https://www.uipath.com/community-blog/community-news/agenthack-2026-winning-architectures |
+| IEEE SA Cybersecurity Hackathon 2026 | 1st **Maya: Autonomous Deception Fabric** | not read | ASSERTED https://standards.ieee.org/beyond-standards/ieee-sa-cybersecurity-hackathon-2026/ |
+| HackHarvard 2023 (newest found) | 1st **TeleSpeech**; 3rd **TrustTrace** | Chrome extension that turns Telegram messages into AI speech; TrustTrace detects donation fraud | ASSERTED https://www.coloradocollege.edu/newsevents/newsroom/2023/cc-coding-team-wins-top-prize-at-harvard-hackathon.html |
+
+Not found: Cal Hacks 12.0 (Oct 2025) and Hack the North 2026 overall winners; HackHarvard 2025 or 2026; any TreeHacks 2nd or 3rd place.
+glendonC's public repos, re-listed with gh on 2026-12-03: no new one since notes/tracks/glendon-inspo.md, and none on security or compliance.
+
+Reading (Claude's inference): the open collegiate grand prizes (Shepherd, Peel, brainwave music) go to something that helps one person in a moment that matters, with a result you can see. The security and agent winners (Gauntlet, Maya) come from sponsor-run events about that topic. Ours is an open-idea event with investor judges, so the first kind is the better model.
