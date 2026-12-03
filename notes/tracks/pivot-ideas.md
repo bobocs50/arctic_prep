@@ -42,3 +42,16 @@ These three are Claude's proposals, screened with the no-brainer test. Nothing h
 | 3 | You cannot tell whether an AI's advice is any good | A forecaster with a track record: it answers "buy now or wait?" style questions, and its hit rate is measured by replaying past questions with only the web as it was then | Time Machine is the whole product | Forecasts sold per question | Highest risk: depends on early access, heavy to build in a day, the model may already know past outcomes |
 
 Claude's pick: 1. It is the only one of the three where the problem, the payer and the demo result (an amount in euros) are all obvious in one sentence.
+
+## Round 4 (2026-12-03, about 11:10): "use the whole of both products, and make it crazy"
+
+The user's brief: use all of CREEM and all of Keenable, the hard part is CREEM, it must be crazy, and in the end we sell software. Claude's proposal; nothing decided (Q-005).
+
+**The patch shop with no owner.** An agent opens its own CREEM store, stocks it with security patches it wrote and proved, and other companies' agents buy them.
+- Problem: a hole is announced in an old version of an open-source library. The maintainers only fix the newest version. Companies stuck on the old one have no fix.
+- Loop: Keenable Monitor sees the advisory → SELECT builds the cited trace and shows no fix exists for the old line → the agent ports the fix back and proves it by replay (red, then green) → the agent creates its own CREEM store with the no-key sandbox call, creates the product and sets the price from what Keenable finds comparable support costs → a buyer's agent that runs that version buys it within its spending limit and gets a license key and the file → its own replay goes green → the same patch sells again to the next buyer at no extra cost.
+- CREEM surface used: agent sandbox (store with no human account, claimed later), products created by API, checkout, signed webhooks, license keys and file delivery, Agentic Marketplace or a plain checkout for the buying agent, credits for the buyer's spending limit, refund if the buyer's replay fails. Source: notes/sponsors/creem.md, notes/tracks/creem.md.
+- Keenable surface used: Monitors, SELECT, Fetch, Time Machine for how long the hole was public.
+- Buyers exist (ASSERTED, vendor pages via search summary, not opened): [HeroDevs](https://www.herodevs.com/support/services) sells drop-in patched releases of end-of-life libraries from a private registry, price on quote. [Seal Security](https://techcrunch.com/2024/02/13/seal-security-wants-to-make-open-source-vulnerability-remediation-easy) sells drop-in replacements with the fix ported back, and raised a $7.4M seed. Both use human engineers and sales quotes; ours is an agent with a public price.
+- Why it differs from the fix-bots (Corgea, ZeroPath, Tolmo): they fix one customer's code under a subscription. This makes one fix and sells it many times.
+- Unknown: selling on the Marketplace is invite-only and "agent pays" is still rolling out (notes/tracks/creem.md); ask CREEM today. Fallback: the buying agent uses a normal test checkout. A store must pass CREEM's category check when claimed; whether security patches pass is not checked. Whether a port can be done live in a demo is untested; pick one small known case.
