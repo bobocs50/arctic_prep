@@ -24,3 +24,8 @@ Who: user · Opened: 2026-12-02 · Blocks: push (D-002)
 Known: notes/inspo/DESIGN.md section A.1 describes both; body-explained switched to violet for its demo
 Settles it: user picks one, looking at notes/inspo/body-explained-frontend 12-16
 Who: user · Opened: 2026-12-02 · Blocks: colour tokens only
+
+## Q-005 — Is the security agent new enough to place top 2 in the room?
+Known: on 2026-12-03 the user said fixing security issues is not impressive because review and security companies already do it. The YC pages back this: Corgea, ZeroPath and Tolmo sell find, verify and fix-by-PR (notes/tracks/security-idea-yc.md). What is ours alone is the billing: per fix that worked, credit returned on failure (D-008).
+Settles it: the user either keeps D-006 with a sharper angle or names a replacement idea
+Who: user · Opened: 2026-12-03 · Blocks: the build

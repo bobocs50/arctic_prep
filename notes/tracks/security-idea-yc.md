@@ -53,3 +53,10 @@ Not YC: Cursor publishes a workflow that upgrades vulnerable dependencies, runs 
 - **Outcome pricing makes bills hard to predict** ([Metronome](https://metronome.com/blog/what-is-outcome-based-pricing-and-how-can-you-use-it)). Prepaid credits answer that, because spend is capped at what was bought.
 - **Q&A to prepare:** "how is this different from Corgea / ZeroPath / Cursor's workflow?" Answer: a cited trace across sources, proof by replay, and you pay per fix that worked.
 - Not found: any of these companies saying it is for teams with no security person. The buyer is still unconfirmed (Q-001).
+
+### Checked in Chrome on the YC pages (2026-12-03, VERIFIED as each company's own claim)
+- **Corgea**, Summer 2023 ([YC](https://www.ycombinator.com/companies/corgea)): "finds and validates vulnerabilities, then generates safe code fixes developers can apply in their existing workflow". Names Zapier and Yageo as customers. Its latest launch is agentic pentesting with many sub-agents.
+- **ZeroPath**, Summer 2024 ([YC](https://www.ycombinator.com/companies/zeropath)): "a GitHub app that detects, verifies, and issues pull requests for security vulnerabilities in your code". Launch price $40 per contributing developer a month ($20 with the launch code). Team size 10.
+- **Tolmo**, Spring 2026 ([YC](https://www.ycombinator.com/companies/tolmo)): agents "triage, verify impact, and remediate security issues autonomously, escalating to humans only when truly necessary". Founders built Sqreen (YC W18) and Datadog's security products. Team size 12. Waitlist only.
+- EdgeBit's page did not load; still ASSERTED.
+- What this confirms: finding, verifying and fixing by PR is a product several funded teams already sell, at about $40 a developer a month. The user raised the same objection on 2026-12-03 ("that's not impressive"); see Q-005.
