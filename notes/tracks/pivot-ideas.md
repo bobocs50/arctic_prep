@@ -67,3 +67,11 @@ Bar set by the user: a no-brainer, a real problem, something people would buy, Y
 | 3 | You cannot tell if a shop or seller is a scam | Paste the link; verdict with evidence, including what the site said before | Alterya (S22), Smyte (W15) | Search, Fetch, Time Machine | Per check | Consumers rarely pay for this |
 
 Claude's pick: 1. People already pay for car history reports (Carfax, carVertical; from Claude's memory, not checked, not YC). Those use registry data and need the VIN; ours works from the listing link and the open web.
+
+## Round 6 (2026-12-03, about 12:05): a wider list, all with YC names already VERIFIED in notes/tracks/yc-*.md
+
+Claude's list for the user to pick from; nothing decided (Q-005). New here (not in the rounds above):
+- **Grant finder** (Candor, W25): describe your company or project; Monitors watch funding calls (EU, Business Finland); a cited table says which you qualify for and why; the agent drafts the application. Paid per drafted application.
+- **Parts watch** (Waybill, S26): paste a hardware parts list; get told when a part is discontinued or its price jumps, with sourced alternatives. Paid per alert. Suits Natalie Chan (hardware).
+- **Toll booth for AI bots** (Orthogonal, W26; Firecrawl, S22 as the crawler that gets charged): one line on your site makes AI crawlers pay per page from CREEM credits; Keenable prices each page by what comparable content sells for. Earlier work: notes/tracks/sproutpass.md, yc-devtools.md.
+- **Tender radar** (Usul, S24; GovDash, W22): public contracts a small firm could win, pushed as they appear. Subscription.
