@@ -75,3 +75,17 @@ Claude's list for the user to pick from; nothing decided (Q-005). New here (not 
 - **Parts watch** (Waybill, S26): paste a hardware parts list; get told when a part is discontinued or its price jumps, with sourced alternatives. Paid per alert. Suits Natalie Chan (hardware).
 - **Toll booth for AI bots** (Orthogonal, W26; Firecrawl, S22 as the crawler that gets charged): one line on your site makes AI crawlers pay per page from CREEM credits; Keenable prices each page by what comparable content sells for. Earlier work: notes/tracks/sproutpass.md, yc-devtools.md.
 - **Tender radar** (Usul, S24; GovDash, W22): public contracts a small firm could win, pushed as they appear. Subscription.
+
+## Round 7 (2026-12-03, about 12:20): back to the software factory, with its two faults fixed
+
+Why: the user said none of rounds 3 to 6 is impressive and that the idea must be built on Keenable and CREEM. Claude's proposal; nothing decided (Q-005).
+
+**The factory that builds what people are asking for.** The user's first idea (2026-12-02: Keenable researches, a layer builds the software, CREEM sells it, no human in the loop) failed on two points: nobody wanted the games, and nobody could judge their quality. Fix both by changing what gets built.
+- Demand: Keenable SELECT finds people on the open web asking "is there a tool that…", grouped by request, with a link to every post. The count of posts is the proof of demand.
+- Build: the agent builds that one small tool from a fixed template (one web tool, or one browser extension) and tests it against the request's own words.
+- Sell: the agent opens its own CREEM store with the no-key sandbox call, creates the product, sets the price from what Keenable finds similar tools cost, and delivers a license key on the checkout webhook. A human claims the store with a token.
+- Watch: a Keenable Monitor keeps looking for new people asking; each one is a lead for a human to answer.
+- Quality is judged twice: the tests, then the market (it sells or it does not).
+- Judge fit: George's pinned repo "genie" sends ideas to autonomous agents that deploy products (noted in an earlier session, not re-read today), so he knows the genre; the new parts are the cited demand and the store with no owner.
+- YC proof: not checked. Replit (W18, Claude's memory) for agents that build software; Flowglad and Sponge (notes/tracks/yc-payments.md, VERIFIED there) for agents that set up payments with no human.
+- Unknown: whether Keenable returns forum and issue posts (the idea candidate note planned the same test); whether a tool built live works every time; whether CREEM's category check accepts stores an agent opened.
