@@ -8,7 +8,7 @@
 
 # Context
 
-Helsinki. What the project is, is still open (Q-001). Plan: docs/PLANS.md.
+Helsinki: an on-call security agent hired per incident (D-006). Open points: Q-001. Plan: docs/PLANS.md.
 Design: glendonC style (D-004); recipes in notes/inspo/DESIGN.md.
 
 # Citation

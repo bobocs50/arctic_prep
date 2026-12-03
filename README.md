@@ -1,6 +1,6 @@
 # Helsinki
 
-What this is: open (docs/OPEN_QUESTIONS.md Q-001). Plan in [docs/PLANS.md](docs/PLANS.md); all docs in [docs/README.md](docs/README.md).
+What this is: an on-call security agent hired per incident (docs/DECISIONS.md D-006). Plan in [docs/PLANS.md](docs/PLANS.md); all docs in [docs/README.md](docs/README.md).
 
 Run the checks: `scripts/gate.sh`
 

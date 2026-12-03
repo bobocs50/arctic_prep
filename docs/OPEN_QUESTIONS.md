@@ -1,12 +1,14 @@
 # Open questions
 
-## Q-001 — What is Helsinki (event, track, product idea)?
-Known: the repo was created empty on 2026-12-02. Event: Arctic Express main track, CREEM × Keenable (notes/HACKATHON.md).
-Leading candidate (user, 2026-12-02): a game factory with no human in the loop. Keenable researches live trends, the layer builds a game, tests it, deploys it, and CREEM sells it. Analog winner: Intel Marketplace (notes/past-winners.md).
-Newer candidate (user, 2026-12-03): an on-call security agent hired per incident (D-005); research in notes/tracks/security-idea-*.md. Not yet stated whether it replaces the game factory.
-Still open: what the buyer pays for (unlock, license key, per play), and whether the challenge reveal at 09:00 changes the brief
-Settles it: the user writes one sentence on what Helsinki is and when it is due
-Who: user · Opened: 2026-12-02 · Blocks: requirements beyond R1, PLANS P1 goal
+## Q-001 — What is still open about the security agent (price, CVE, buyer)?
+Known: Helsinki is an on-call security agent hired per incident (D-005, D-006), triggered by an advisory (D-007), paid with prepaid CREEM credits (D-008), with a human approving the fix (D-009). Event: Arctic Express main track, CREEM × Keenable (notes/HACKATHON.md). Research: notes/tracks/security-idea-*.md.
+Still open:
+- the price per credit (no market price is in the notes);
+- which real CVE, dependency and stack the demo uses. Pick it only after checking that Keenable returns the advisory pages;
+- the buyer is assumed to be small SaaS teams with no security person, not confirmed;
+- whether the challenge reveal at 09:00 changes the brief.
+Settles it: the team picks the CVE after the Keenable coverage check and names a price
+Who: team · Opened: 2026-12-02 · Blocks: the demo app, PLANS P1 steps
 
 ## Q-002 — Which stack (Python, TS, both)?
 Known: nothing yet; the gate runs only the boundary check
