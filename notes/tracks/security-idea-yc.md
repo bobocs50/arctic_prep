@@ -70,3 +70,16 @@ Checked with two WebSearch queries; pages not opened, so ASSERTED unless a prima
 - **Catch 2 (Claude's memory of the act, not checked):** it covers makers of products with digital elements (software or hardware placed on the EU market). A pure SaaS company is mostly outside it. The buyer changes from "small SaaS team" to "small company that ships software or devices".
 - **Catch 3 (Claude's reading):** the clock starts when the maker becomes aware, not when a web page was published. A Keenable timestamp proves when we told them and what they did after; it does not define the clock.
 - ENISA SME survey ([report](https://www.enisa.europa.eu/publications/sme-cra-survey-report)): 66% had heard of the act; 13% had a good understanding of the **documentation** requirements (not of incident response). 194 responses, Feb to Mar 2026, and ENISA says it is not representative. "Incident response was the weakest area" appeared only in a secondary blog. "Over 70% lack budget, staff and time" was not found.
+
+## Angle: "people buy compliance, not security" (2026-12-03, about 11:30)
+The user's bar: a no-brainer that fixes a real problem and that people would buy, with YC proof.
+YC directory search "security questionnaire", read in Chrome 2026-12-03 (VERIFIED as the directory shows them; company pages not read):
+| Company | Batch | Directory tagline |
+|---|---|---|
+| Vanta | Winter 2018 | "the proven leader in automated compliance helping startups…" |
+| SafeBase | Summer 2020 | "Trust Center platform that scales customer security reviews" |
+| Wolfia | Summer 2022 | "We help security, legal and sales teams answer customer questions" |
+| Skypher | Winter 2020 | "AI agent for Compliance Questionnaires Automation" |
+| Stacksi | Winter 2021 | "Automated Answers to Security Questionnaires" |
+Reading (Claude's): these sell because a rule or a customer forces the purchase, not because the buyer wants security. The 24-hour-clock angle above has the same shape with a newer rule, so the pitch line is "Vanta for the EU Cyber Resilience Act".
+Not checked: directory searches for "cyber resilience act" and "compliance automation SOC 2" never finished loading, so whether a YC company already does this for the act is unknown.
