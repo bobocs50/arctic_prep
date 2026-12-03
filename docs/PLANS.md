@@ -14,5 +14,6 @@ Steps:
 - [ ] 2026-12-03: add teammates to the SCP relay (arctichack org) and start talking over it (notes/TEAM_RELAY.md 1)
 Log:
 - 2026-12-02: harness installed, yolo mode (D-002)
+- 2026-12-03: paid step: a 6-agent workflow stress-tested the agent-security idea. About 347k subagent tokens, 83 s. Output in notes/tracks/security-idea-swarm.md
 
 ## Completed
