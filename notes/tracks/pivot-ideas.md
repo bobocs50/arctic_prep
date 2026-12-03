@@ -29,3 +29,16 @@ Company name, tagline and batch are as the YC directory search shows them (VERIF
 | "Is this used car a trap?" | Carsabi (W12, "search engine for used cars"), Jerry (S17, "AI agent to manage all your physical assets") | Known faults, recalls and fair price for the model and year, with sources |
 | "Should I take this job?" | Tsenta (S26), Simplify (W21) (job search, not company checks) | Company claims vs what the web shows |
 | "What did I agree to?" | none found (queries: "terms of service contracts consumers", "consumer legal rights") | no YC backing found |
+
+## Round 3 (2026-12-03, about 10:50): after the user said the security agent is "no idea"
+
+Why: the user said the room is full of very strong builders, so execution is a given and the idea decides (Q-005).
+These three are Claude's proposals, screened with the no-brainer test. Nothing here is checked against the YC directory, and no numbers are measured. Nothing decided.
+
+| # | Everyday problem | Idea | Keenable | CREEM | Weak point |
+|---|---|---|---|---|---|
+| 1 | Companies owe you money and you never claim it | "Owed": list what you bought, flew and subscribe to; the agent finds what you are owed (delayed flights, faulty goods still under legal guarantee, recalls, settlements), shows the rule and the source, and writes the claim | SELECT builds the cited table of entitlements; Monitors watch for new ones | Fee only when a claim is ready, or a share of the money recovered | Single-purpose rivals exist (AirHelp for flights, ASSERTED); needs the user's purchases as input |
+| 2 | AI answers sound right but may be out of date | Paste any AI answer; each claim is marked true, false or **outdated** (was true, changed since), with a source and the date it changed | Search and Fetch for the check; Time Machine for "was true then" | Credits per check; an API so other agents check before they answer | Keenable scored 23 of 39 on questions about now (judges/george-trushevskij.md), so the demo leans on its weak side; Time Machine is early access |
+| 3 | You cannot tell whether an AI's advice is any good | A forecaster with a track record: it answers "buy now or wait?" style questions, and its hit rate is measured by replaying past questions with only the web as it was then | Time Machine is the whole product | Forecasts sold per question | Highest risk: depends on early access, heavy to build in a day, the model may already know past outcomes |
+
+Claude's pick: 1. It is the only one of the three where the problem, the payer and the demo result (an amount in euros) are all obvious in one sentence.
